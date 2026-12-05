@@ -1,0 +1,40 @@
+# Phase 1 spike: alf.io CVE-2024-45300 (promo code limit overrun).
+# prefix  = 2.0-M4-2407 (last release WITHOUT fix 53b3309e)
+# fixed   = 2.0-M5       (first release WITH the fix)
+services:
+  db:
+    image: postgres:13
+    environment:
+      POSTGRES_USER: alfio
+      POSTGRES_PASSWORD: alfio
+      POSTGRES_DB: postgres
+    ports: ["55432:5432"]
+    volumes:
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U alfio"]
+      interval: 3s
+      retries: 30
+
+  alfio-prefix:
+    build: { context: ., dockerfile: prefix.Dockerfile }
+    image: invarik-spike/alfio-prefix:2.0-M4-2407
+    environment: &alfioenv
+      POSTGRES_PORT_5432_TCP_PORT: 5432
+      POSTGRES_PORT_5432_TCP_ADDR: db
+      POSTGRES_ENV_POSTGRES_DB: alfio_prefix
+      POSTGRES_ENV_POSTGRES_USERNAME: alfio
+      POSTGRES_ENV_POSTGRES_PASSWORD: alfio
+      SPRING_PROFILES_ACTIVE: dev,jdbc-session
+    ports: ["8080:8080"]
+    depends_on:
+      db: { condition: service_healthy }
+
+  alfio-fixed:
+    image: alfio/alf.io:2.0-M5
+    environment:
+      <<: *alfioenv
+      POSTGRES_ENV_POSTGRES_DB: alfio_fixed
+    ports: ["8081:8080"]
+    depends_on:
+      db: { condition: service_healthy }

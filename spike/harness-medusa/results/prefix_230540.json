@@ -1,0 +1,651 @@
+{
+  "base": "http://localhost:9000",
+  "label": "prefix",
+  "mode": "concurrent",
+  "n": 5,
+  "results": [
+    {
+      "trial": 1,
+      "cart_id": "cart_01M8A61ZH1WSC19YH8XKNRS52K",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 164666,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 106875
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 165416
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 143708
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 4583
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 750
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "cart_id": "cart_01M8A620ZRNNP7FG6HJGNFGBYD",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 93917,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 94667
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 750
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 16250
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 4292
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 2292
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "cart_id": "cart_01M8A622E0FTHGMNX0ZB2J3Y1R",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 27458,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 28250
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 24583
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 4000
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 12167
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 792
+        }
+      ]
+    },
+    {
+      "trial": 4,
+      "cart_id": "cart_01M8A623V18Z9CP96747FECC3B",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 48959,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 28458
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 19416
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 8791
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 49875
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 916
+        }
+      ]
+    },
+    {
+      "trial": 5,
+      "cart_id": "cart_01M8A625A3162S072J98AFQK9Y",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 24875,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 25917
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 14583
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 3125
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 23042
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1042
+        }
+      ]
+    },
+    {
+      "trial": 6,
+      "cart_id": "cart_01M8A626RAN7BZ0TXTZ74AF6NV",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 27167,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 24583
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 15833
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 9166
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 27875
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 708
+        }
+      ]
+    },
+    {
+      "trial": 7,
+      "cart_id": "cart_01M8A6286M5SZBACGZ4YY1SX1B",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 45292,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 11500
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 46709
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 39792
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 18000
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1417
+        }
+      ]
+    },
+    {
+      "trial": 8,
+      "cart_id": "cart_01M8A629NAPH2NAMSEJ7PN0GFT",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 34500,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 35000
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 750
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 9875
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 2292
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 35250
+        }
+      ]
+    },
+    {
+      "trial": 9,
+      "cart_id": "cart_01M8A62B3QKZ01E5MVBSMT422T",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 130000,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 122583
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 108958
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 43167
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 130875
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 875
+        }
+      ]
+    },
+    {
+      "trial": 10,
+      "cart_id": "cart_01M8A62CJKZE0WTYGZHEH5TPWQ",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 68167,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 69125
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 31167
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 5500
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 17000
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 958
+        }
+      ]
+    },
+    {
+      "trial": 11,
+      "cart_id": "cart_01M8A62E1AR92V3RW46MC57MHK",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 34708,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 35416
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 14375
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 7708
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 33208
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 708
+        }
+      ]
+    },
+    {
+      "trial": 12,
+      "cart_id": "cart_01M8A62FGBS2PEC9GEW5W1Z9X1",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 45417,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 46250
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 32083
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 7500
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 20333
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 833
+        }
+      ]
+    },
+    {
+      "trial": 13,
+      "cart_id": "cart_01M8A62GZGEJ4WVQ8DC0AMH73N",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 25875,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 8291
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1166
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1291
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 27041
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 22125
+        }
+      ]
+    },
+    {
+      "trial": 14,
+      "cart_id": "cart_01M8A62JDRK7XPPK1EGKE79THG",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 30417,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 31292
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 16917
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 28208
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 4875
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 875
+        }
+      ]
+    },
+    {
+      "trial": 15,
+      "cart_id": "cart_01M8A62KWQTJJ053PD4QCV4M2Q",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 33667,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 34917
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 19459
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 9459
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 32625
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1250
+        }
+      ]
+    },
+    {
+      "trial": 16,
+      "cart_id": "cart_01M8A62NBKS2ZSMXXVD7YTZ2XY",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 40083,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 37959
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 26750
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 41250
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 8292
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1167
+        }
+      ]
+    },
+    {
+      "trial": 17,
+      "cart_id": "cart_01M8A62PSXTKD4M62M4TX0KZDA",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 26833,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 27416
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 22458
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 4375
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 16833
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 583
+        }
+      ]
+    },
+    {
+      "trial": 18,
+      "cart_id": "cart_01M8A62R7FT1W28JCY4VQZKKXF",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 36708,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 15917
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 38458
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 30875
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 10750
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1750
+        }
+      ]
+    },
+    {
+      "trial": 19,
+      "cart_id": "cart_01M8A62SP1PW4FQ01HEE8NS6CX",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 27250,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 28042
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 14834
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 3625
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 26375
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 792
+        }
+      ]
+    },
+    {
+      "trial": 20,
+      "cart_id": "cart_01M8A62V578S4YQ42J8CT58KSK",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 51250,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 52208
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 25166
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 11291
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 38916
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 958
+        }
+      ]
+    }
+  ],
+  "trials": 20,
+  "unverified": 0,
+  "violations": 20
+}

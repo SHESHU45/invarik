@@ -1,0 +1,132 @@
+{
+  "base": "http://localhost:8081",
+  "label": "fixed",
+  "n": 5,
+  "results": [
+    {
+      "trial": 1,
+      "promo_code": "T01384601F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "send_spread_ns": 143333,
+      "buyers": [
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 144125,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.519+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 792,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.519+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 64875,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.519+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 1542,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.519+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 125334,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.519+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "promo_code": "T01384602F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "send_spread_ns": 208291,
+      "buyers": [
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 210166,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.580+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 39375,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.580+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 8541,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.580+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 19208,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.579+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 1875,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.579+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "promo_code": "T01384603F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "send_spread_ns": 155834,
+      "buyers": [
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 1958,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.634+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 17208,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.634+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 157750,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.634+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 155166,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.634+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 1916,
+          "error": "{\"timestamp\":\"2026-11-25T20:08:46.634+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v2/public/event/spike-event/reserve-tickets\"}"
+        }
+      ]
+    }
+  ],
+  "trials": 3,
+  "violations": 0
+}

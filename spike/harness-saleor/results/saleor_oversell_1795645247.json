@@ -1,0 +1,215 @@
+[
+  {
+    "Scenario": "oversell",
+    "Invariant": "variant with 1 sellable unit, N paid checkouts complete ⇒ ≤ 1 order, allocated ≤ quantity in every stock row",
+    "SeqViol": 0,
+    "SeqUnv": 10,
+    "ConViol": 0,
+    "ConUnv": 10,
+    "Trials": 10,
+    "Seq": [
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      }
+    ],
+    "Con": [
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 100750,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 225834,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 139166,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 75917,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 83333,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 164959,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 268417,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 117292,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 112875,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": true,
+        "Detail": "orders=0 overallocated_rows=0",
+        "Hist": {
+          "INSUFFICIENT_STOCK": 5
+        },
+        "Spread": 218916,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"INSUFFICIENT_STOCK\",\"message\":\"Insufficient product stock: S\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      }
+    ]
+  }
+]

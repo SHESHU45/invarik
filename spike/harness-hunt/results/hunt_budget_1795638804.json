@@ -1,0 +1,60 @@
+[
+  {
+    "Scenario": "budget",
+    "Invariant": "campaign usage budget limit=1, N carts with the code complete ⇒ budget.used \u003c= 1 AND orders using it \u003c= 1",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 2,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "ConTrials": 2,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 orders_with_promo=1 budget_used=1 limit=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Promotion usage exceeds the budget limit.\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 orders_with_promo=1 budget_used=1 limit=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Promotion usage exceeds the budget limit.\"}"
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 orders_with_promo=1 budget_used=1 limit=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 51917,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Promotion usage exceeds the budget limit.\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 orders_with_promo=1 budget_used=1 limit=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 28125,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Promotion usage exceeds the budget limit.\"}"
+      }
+    ]
+  }
+]

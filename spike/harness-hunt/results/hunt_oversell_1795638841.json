@@ -1,0 +1,82 @@
+[
+  {
+    "Scenario": "oversell",
+    "Invariant": "stock S=1, N different carts complete ⇒ orders containing the variant \u003c= 1 AND reserved \u003c= stocked",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 3,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "ConTrials": 3,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 new_reservations=1 reserved=2 stocked=2",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Not enough stock available for item iitem_01M8A6EVJ3PESNM8RA4CJ3W427 at location sloc_01M8A6EVCD4HDE7N2C5DF7GMVV\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 new_reservations=1 reserved=3 stocked=3",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Not enough stock available for item iitem_01M8A6EVJ3PESNM8RA4CJ3W427 at location sloc_01M8A6EVCD4HDE7N2C5DF7GMVV\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 new_reservations=1 reserved=4 stocked=4",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Not enough stock available for item iitem_01M8A6EVJ3PESNM8RA4CJ3W427 at location sloc_01M8A6EVCD4HDE7N2C5DF7GMVV\"}"
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 new_reservations=1 reserved=5 stocked=5",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 74458,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Not enough stock available for item iitem_01M8A6EVJ3PESNM8RA4CJ3W427 at location sloc_01M8A6EVCD4HDE7N2C5DF7GMVV\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 new_reservations=1 reserved=6 stocked=6",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 72042,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Not enough stock available for item iitem_01M8A6EVJ3PESNM8RA4CJ3W427 at location sloc_01M8A6EVCD4HDE7N2C5DF7GMVV\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 new_reservations=1 reserved=7 stocked=7",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 97917,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Not enough stock available for item iitem_01M8A6EVJ3PESNM8RA4CJ3W427 at location sloc_01M8A6EVCD4HDE7N2C5DF7GMVV\"}"
+      }
+    ]
+  }
+]

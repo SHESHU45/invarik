@@ -1,0 +1,37 @@
+# testapp bug "limit": coupon redemption checks the count, then inserts (check-then-act).
+# Expected: buggy instance VIOLATED, fixed instance NO_VIOLATION_FOUND.
+name: testapp.coupon_limit
+description: A coupon with limit 1 is redeemed at most once, however many users redeem it at the same time.
+target:
+  base_url: ${TESTAPP_URL}
+  db: ${TESTAPP_DB}
+auth:
+  api: { header: Authorization, value: "Bearer ${TESTAPP_API_KEY}" }
+
+setup:
+  - request: { auth: api, method: POST, path: /coupons, json: { code: "c-{{ uniq }}", limit: 1 } }
+    success: { status: "201" }
+    capture: { code: $.code }
+
+burst:
+  actors: [2, 5]
+  step:
+    request: { auth: api, method: POST, path: "/coupons/{{ .code }}/redeem", json: { user: "user-{{ .actor }}" } }
+    success: { status: "200" }
+
+invariants:
+  - id: redemptions-within-limit
+    provenance: TEAM_LOCKED
+    must_be_empty: |
+      select c.code, c.usage_limit, count(r.id) as redemptions
+      from coupons c join redemptions r on r.code = c.code
+      where c.code = :code group by c.code, c.usage_limit having count(r.id) > c.usage_limit
+    witness: select 1 from redemptions where code = :code
+  - id: counter-matches-rows
+    description: the coupon's own counter agrees with the redemption rows (bookkeeping drift)
+    must_be_empty: |
+      select c.code from coupons c
+      where c.code = :code and c.used <> (select count(*) from redemptions r where r.code = c.code)
+    witness: select 1 from redemptions where code = :code
+
+trials: 20

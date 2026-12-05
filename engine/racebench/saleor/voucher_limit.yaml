@@ -1,0 +1,125 @@
+# Saleor 3.23.50 finding (spike/REPORT_saleor.md): a usage-limit-1 voucher discounts every concurrent checkout.
+# Hand harness: 10/10 concurrent (n=2 and n=5; all 5 orders discounted) vs 0/10 sequential.
+name: saleor.voucher_limit
+description: A voucher with usage limit 1 may discount at most one order, counted by discount rows, not the counter.
+target:
+  base_url: ${SALEOR_URL}
+  db: ${SALEOR_DB_DSN}
+auth:
+  app: { header: Authorization, value: "Bearer ${SALEOR_APP_TOKEN}" }
+
+setup:
+  - sql: |
+      select encode(convert_to('Channel:' || id, 'UTF8'), 'base64') as channel_gid
+      from channel_channel where slug = 'default-channel'
+    capture: { channel_gid: channel_gid }
+  - sql: |
+      select encode(convert_to('ProductVariant:' || pv.id, 'UTF8'), 'base64') as variant_gid
+      from product_productvariant pv join product_product p on p.id = pv.product_id
+      where p.name = 'Team Shirt' and pv.track_inventory order by pv.id limit 1
+    capture: { variant_gid: variant_gid }
+  - sql: update warehouse_stock set quantity = quantity_allocated + 100 where product_variant_id =
+         (select pv.id from product_productvariant pv join product_product p on p.id = pv.product_id
+          where p.name = 'Team Shirt' and pv.track_inventory order by pv.id limit 1)
+  - request:
+      auth: app
+      path: /graphql/
+      graphql:
+        query: |
+          mutation($in: VoucherInput!) {
+            voucherCreate(input: $in) { voucher { id codes(first: 1) { edges { node { code } } } } errors { field code } }
+          }
+        variables:
+          in: { name: "lim-{{ uniq }}", addCodes: ["LIM{{ uniq }}"], type: ENTIRE_ORDER,
+                discountValueType: PERCENTAGE, usageLimit: 1 }
+    success: { status: "200", jsonpath_empty: $.data.voucherCreate.errors, jsonpath_absent: $.errors }
+    capture:
+      voucher_id: $.data.voucherCreate.voucher.id
+      voucher_code: $.data.voucherCreate.voucher.codes.edges[0].node.code
+  - request:
+      auth: app
+      path: /graphql/
+      graphql:
+        query: |
+          mutation($id: ID!, $in: VoucherChannelListingInput!) {
+            voucherChannelListingUpdate(id: $id, input: $in) { errors { field code } }
+          }
+        variables: { id: "{{ .voucher_id }}", in: { addChannels: [{ channelId: "{{ .channel_gid }}", discountValue: 10 }] } }
+    success: { status: "200", jsonpath_empty: $.data.voucherChannelListingUpdate.errors }
+
+setup_per_actor:
+  - request:
+      auth: app
+      path: /graphql/
+      graphql:
+        query: |
+          mutation($in: CheckoutCreateInput!) {
+            checkoutCreate(input: $in) { checkout { id token shippingMethods { id } } errors { field code } }
+          }
+        variables:
+          in:
+            channel: default-channel
+            email: "buyer-{{ uniq }}@example.test"
+            lines: [{ variantId: "{{ .variant_gid }}", quantity: 1 }]
+            shippingAddress: &addr { firstName: Spike, lastName: Test, streetAddress1: 1 Test St, city: New York,
+                                     postalCode: "10001", country: US, countryArea: NY }
+            billingAddress: *addr
+    success: { status: "200", jsonpath_empty: $.data.checkoutCreate.errors }
+    capture:
+      checkout_id: $.data.checkoutCreate.checkout.id
+      checkout_token: $.data.checkoutCreate.checkout.token
+      shipping_method_id: $.data.checkoutCreate.checkout.shippingMethods[0].id
+  - request:
+      auth: app
+      path: /graphql/
+      graphql:
+        query: |
+          mutation($id: ID!, $m: ID!) { checkoutDeliveryMethodUpdate(id: $id, deliveryMethodId: $m) { errors { code } } }
+        variables: { id: "{{ .checkout_id }}", m: "{{ .shipping_method_id }}" }
+    success: { status: "200", jsonpath_empty: $.data.checkoutDeliveryMethodUpdate.errors }
+  - request:
+      auth: app
+      path: /graphql/
+      graphql:
+        query: |
+          mutation($id: ID!, $c: String!) { checkoutAddPromoCode(id: $id, promoCode: $c) { errors { field code } } }
+        variables: { id: "{{ .checkout_id }}", c: "{{ .voucher_code }}" }
+    success: { status: "200", jsonpath_empty: $.data.checkoutAddPromoCode.errors }
+  - request:
+      auth: app
+      path: /graphql/
+      graphql:
+        query: "query($id: ID!) { checkout(id: $id) { totalPrice { gross { amount } } } }"
+        variables: { id: "{{ .checkout_id }}" }
+    capture: { total: $.data.checkout.totalPrice.gross.amount }
+  - request:   # record an external charge for the discounted total (no real PSP)
+      auth: app
+      path: /graphql/
+      graphql:
+        query: |
+          mutation($id: ID!, $t: TransactionCreateInput!) { transactionCreate(id: $id, transaction: $t) { errors { field code } } }
+        variables:
+          id: "{{ .checkout_id }}"
+          t: { name: invarik, pspReference: "psp-{{ uniq }}", amountCharged: { amount: "{{ .total }}", currency: USD } }
+    success: { status: "200", jsonpath_empty: $.data.transactionCreate.errors }
+
+burst:
+  actors: [2, 5]
+  step:
+    request:
+      auth: app
+      path: /graphql/
+      graphql:
+        query: "mutation($id: ID!) { checkoutComplete(id: $id) { order { id } errors { code } } }"
+        variables: { id: "{{ .checkout_id }}" }
+    success: { status: "200", jsonpath_empty: $.data.checkoutComplete.errors, jsonpath_absent: $.errors }
+
+invariants:
+  - id: voucher-discount-at-most-once
+    description: count every order from these checkouts carrying a voucher-type discount, with or without a code
+    must_be_empty: |
+      select count(*) as discounted_orders from discount_orderdiscount d
+      join order_order o on o.id = d.order_id
+      where d.type = 'voucher' and o.checkout_token::text = any(:checkout_token)
+      having count(*) > 1
+    witness: select 1 from order_order o where o.checkout_token::text = any(:checkout_token)

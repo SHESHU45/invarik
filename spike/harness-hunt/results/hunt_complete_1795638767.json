@@ -1,0 +1,52 @@
+[
+  {
+    "Scenario": "complete",
+    "Invariant": "N completions of the SAME cart ⇒ at most 1 order, at most 1 reservation per line item",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 2,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "ConTrials": 2,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 max_reservations_per_line=0",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 max_reservations_per_line=0",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 max_reservations_per_line=0",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 94500
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 max_reservations_per_line=0",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 66500
+      }
+    ]
+  }
+]

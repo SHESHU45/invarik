@@ -1,0 +1,2091 @@
+{
+  "base": "http://localhost:9001",
+  "label": "fixedn20",
+  "mode": "concurrent",
+  "n": 20,
+  "results": [
+    {
+      "trial": 1,
+      "cart_id": "cart_01M8A648JTG4NZB87V0MBYKDSD",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 255292,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 218584
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 2334,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 193709
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 210250,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 257167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 194584
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 50792,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 119334,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 113042
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 92625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 106042
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 200709,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 184792,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1875
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 157542
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 137042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 103709
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 95042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 130667,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 170167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "cart_id": "cart_01M8A64AY1SWZDK48RYF4Z68P2",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 101792,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 96750,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 95875
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 3542,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 99459,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 94917,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 87250,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 79584,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 91375,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 87875,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 91084
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 103334
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 99875
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 83417,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 30834
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 22500,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1542
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 22000
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 64084,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 8167
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 75750,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "cart_id": "cart_01M8A64D85VJHR70T9H7KPH4GG",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 64916,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 44667,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 3917
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 43917,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 23417,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 12083
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 53083
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 63667
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 38583
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 23333,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 27292
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 7708,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 47917
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 68833,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 36708,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 39125
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 30458,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 34458,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 23250,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 19125,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 26000,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 4,
+      "cart_id": "cart_01M8A64FKC8K30PRD5Q1H2XM6D",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 125625,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 97375,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 90333,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1166
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 85125,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 16666
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 57875
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 7166
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 26958
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 30166,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 95208
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 126791,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 103041,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 112750,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 96666,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 88708,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 40166
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 35625
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 30958,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 23833,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 2666,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 5,
+      "cart_id": "cart_01M8A64HZ0EGKPEE96V3APFBFJ",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 120917,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 12125
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 47667,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 52542
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 101792
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 11209,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 57500
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 33334,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 38959
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 36292,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 84625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 122959,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 91125
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 24625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 29125,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 26625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 122375,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 112334,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 47959
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 53000,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 2042
+        }
+      ]
+    },
+    {
+      "trial": 6,
+      "cart_id": "cart_01M8A64M9H667VNKFYQW0SJJFY",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 108375,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 100792,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 96000,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1750
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 84958,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 83958,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 92292,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 97375,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 103292
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 97458
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 6042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 110125
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 90792,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 55375
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 104875,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 14667,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 32250
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 31167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 26458
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 47542,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 57750
+        }
+      ]
+    },
+    {
+      "trial": 7,
+      "cart_id": "cart_01M8A64PM4ES090D0MQEA514JJ",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 103458,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 66792,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 5500
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 60959
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 17667
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 32959,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 26417,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 46584,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 61667
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 51292,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 56417,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 38917
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 43167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 39334
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 84250,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 105792
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 71375,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 71292,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 29625
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 50750,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 2334,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 8,
+      "cart_id": "cart_01M8A64RYS5ZSR6NRX9A0JZ8TN",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 103625,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 93833,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 82625
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 17167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 88292
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 89833,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 4458
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 29875,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 96458
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 10083
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 93292
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 85125,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 92208,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 83667,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 105792,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 101167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 38042
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 32375
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 25208,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 97042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 2167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 9,
+      "cart_id": "cart_01M8A64V8QWYP4ZNAXMQBJD4CG",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 116083,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 118042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 54834
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1959
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 116209,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 105042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 15792
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 35542,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 30250
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 30542
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 79125,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 7625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 50625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 47459
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 60834,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 46667,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 39959
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 36667,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 31000,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 22875,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 66250
+        }
+      ]
+    },
+    {
+      "trial": 10,
+      "cart_id": "cart_01M8A64XKK4B3TJ3YAH5DBG7EF",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 59542,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 51542,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 45333,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 61167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 49750
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 13375,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1625
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 33667
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 35917,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 50583
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 27042
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 9125,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 32833,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 30083
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 27083,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 22083,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 20458,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 46083,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 38958
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 34625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 56625
+        }
+      ]
+    },
+    {
+      "trial": 11,
+      "cart_id": "cart_01M8A64ZX38RYTGRA76NAZHCJG",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 133334,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 114875,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 134917,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 99625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 125042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1958
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 98667
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 106333
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 95458,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 85042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 112208,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 29250
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 22333,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 19458
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 85875
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 7292
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 103583,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 71000,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 39833
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 91750,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 1583,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 12,
+      "cart_id": "cart_01M8A6527NCBQNKPSZ7F41HJ75",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 156125,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 118209,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 79625
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1459
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 78417
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 75292,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 82542,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 8792,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 69417,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 76250,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 71875,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 69042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 110084
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 22375
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 92292
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 148375,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1417
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 157542,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 132209,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 126542,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 87167
+        }
+      ]
+    },
+    {
+      "trial": 13,
+      "cart_id": "cart_01M8A654GQPYR66ZZKRYJV43XG",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 226750,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 212083,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 228416,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 169916
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1666
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 2041,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 101833
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 62916
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 124500
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 82750,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 25291,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 21458
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 112500
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 135958,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 190291,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 204500,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 201750,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 102041,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 40166,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 120875
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 159958,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 14,
+      "cart_id": "cart_01M8A656W0N95EYSHG3GRBXCY7",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 131625,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 76250
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 74375,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 64708,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 66500,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 49583
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 45792
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 72167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 79417,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 84750,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 60417
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 70583,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 26417,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 52917
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 50375
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 89167
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 91458,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 16833,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 134625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 3000
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 5333,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 15,
+      "cart_id": "cart_01M8A659821ZWRRZ9933H4MRX1",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 210375,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 157083
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 212166,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 143666,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1791
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 30708
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 151625
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 109583,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 138291,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 14583,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 128875,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 169958,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 180416,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 168416,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 54625
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 6333
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 131041
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 89416,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 80916
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 43583,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 179125,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 16,
+      "cart_id": "cart_01M8A65BMGTF3BYMQ7678AJ8V4",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 86125,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 88500
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 66625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 73958
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 72125
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 16208,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 4541
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 50916,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 46166,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 40041,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 9958
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 72375
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 56458
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 53208,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 30666,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 90666,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 64833,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 56166
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 48583,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 80583,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 61333,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 17,
+      "cart_id": "cart_01M8A65E065W7C8F6XYVKZS0C9",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 248042,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 250292,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 156250,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 186417
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 138125
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 25375
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 226834,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 216167
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 2250
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 17167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 161084,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 27667,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 227459,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 15875,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 20209,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 3250,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 27375
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 22417
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 19584,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 11250,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 156209
+        }
+      ]
+    },
+    {
+      "trial": 18,
+      "cart_id": "cart_01M8A65GAA7G10C40BM5F67XB7",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 98084,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 88209,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 50584
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 29000
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 38209
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 35709,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 21250,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 44709,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 97709,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 95042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 93625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 85750,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 58542
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 98959,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 96875,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 14667,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 100584,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 43625
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 33792
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 2500
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 4875
+        }
+      ]
+    },
+    {
+      "trial": 19,
+      "cart_id": "cart_01M8A65JKVX4T51ZR3N9FRDEFR",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 83166,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 85125,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 71167
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1959
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 49084,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 51417
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 31209
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 4584
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 41959,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 34584,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 40042
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 21375,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 35042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 24250,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 28000,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 19917
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 49792
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 39000,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 10834,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 46042,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 80000,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        }
+      ]
+    },
+    {
+      "trial": 20,
+      "cart_id": "cart_01M8A65MYDTGABEJ5YBKMZSJ0N",
+      "http_successes": 8,
+      "max_adjustments_per_item_promotion": 1,
+      "sum_adjustment_amount": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 113083,
+      "attacks": [
+        {
+          "status": 500,
+          "sent_offset_ns": 43625,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 74209,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 26292
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 101334,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 13125
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 89542
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 71084,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 83209
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 80542,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 84375
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 76667,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 49417
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 93917,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 35125
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 30834,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 25500,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 8584,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 115167,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 500,
+          "sent_offset_ns": 110542,
+          "error": "{\"code\":\"unknown_error\",\"type\":\"unknown_error\",\"message\":\"An unknown error occurred.\"}"
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 2084
+        }
+      ]
+    }
+  ],
+  "trials": 20,
+  "unverified": 0,
+  "violations": 0
+}

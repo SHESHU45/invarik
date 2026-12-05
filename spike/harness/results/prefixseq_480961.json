@@ -1,0 +1,932 @@
+{
+  "base": "http://localhost:8080",
+  "label": "prefixseq",
+  "mode": "sequential",
+  "n": 5,
+  "results": [
+    {
+      "trial": 1,
+      "promo_code": "T48096101P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 26686709,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "021d8026-b48d-430a-adb3-321784434e82",
+          "sent_offset_ns": 166
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "0e805a79-e5cc-4a95-9625-b2c7e66476e1",
+          "sent_offset_ns": 15159375,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "aad2d5a7-7cbe-4320-88db-211ef0c993bb",
+          "sent_offset_ns": 19472791,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "34977fa5-f6a1-40cc-8e39-41e30e5d2015",
+          "sent_offset_ns": 23157708,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "2317ed05-8759-4e4d-a0e1-8676d76e8da1",
+          "sent_offset_ns": 26686875,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "promo_code": "T48096102P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 25991417,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "38ba8be3-c19b-4695-b023-ae6e1a12b76d",
+          "sent_offset_ns": 83
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "fa8d2954-8cbc-4471-a090-31cab10b196b",
+          "sent_offset_ns": 14825625,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "de97e6a1-e5d7-4515-9d21-bb383d35e6af",
+          "sent_offset_ns": 19013750,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "145c7574-e0ea-46f3-9887-c818e67b8bce",
+          "sent_offset_ns": 22562208,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "9c3fb074-99ac-410c-9661-f919a0f1c483",
+          "sent_offset_ns": 25991500,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "promo_code": "T48096103P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 25196250,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "82b3c935-a543-48d1-af0c-37fa7a16f7f3",
+          "sent_offset_ns": 208
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "a38995c8-987e-4391-980b-f47345a07520",
+          "sent_offset_ns": 13707250,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "fa893525-41b6-4fdf-9b43-f2cd490ac9ad",
+          "sent_offset_ns": 17808916,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "be872276-ff87-4048-aa74-924ced581d0b",
+          "sent_offset_ns": 21563083,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "61b79c97-0cf2-42b7-aa0f-e9c16ba3e9c8",
+          "sent_offset_ns": 25196458,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 4,
+      "promo_code": "T48096104P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 26273875,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "f6e74a30-ea23-42a4-93d3-018d69c4d8e7",
+          "sent_offset_ns": 250
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "6debef0f-e660-4d95-9f97-ffca88a261e6",
+          "sent_offset_ns": 14307666,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "c14f4372-5953-4514-9955-3e81a3b82b76",
+          "sent_offset_ns": 18609416,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "fa277069-eb06-42fb-b0d8-e788341f2469",
+          "sent_offset_ns": 22567416,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "a4c876d9-a8f6-462f-b15f-698e713ac9b4",
+          "sent_offset_ns": 26274125,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 5,
+      "promo_code": "T48096105P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 24702625,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "08f49677-4047-4fce-9810-a567eb8fb919",
+          "sent_offset_ns": 250
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "948a1999-d4d3-4138-8fb7-6339fcac79bc",
+          "sent_offset_ns": 13562625,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "9acc161b-1ad2-4596-b0c4-95297c809943",
+          "sent_offset_ns": 17123042,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "5dee9885-8aed-4014-aa3d-26a1c7a27d0d",
+          "sent_offset_ns": 20770792,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "ac91b5fa-e8b7-469b-99c0-63f2e2988075",
+          "sent_offset_ns": 24702875,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 6,
+      "promo_code": "T48096106P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 28974042,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "25e99437-6387-4590-aed4-1bbabafb42e2",
+          "sent_offset_ns": 417
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "37e65443-8c55-4388-833c-8847950c5fb4",
+          "sent_offset_ns": 16499417,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "eebd476b-9f4a-4fc1-953d-0a9f856976ff",
+          "sent_offset_ns": 20969125,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "f44ae9b1-cb90-4426-a4f0-a53a60cf40f1",
+          "sent_offset_ns": 25174667,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "21b89cd0-f348-415e-98d2-fa7ab884eddc",
+          "sent_offset_ns": 28974459,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 7,
+      "promo_code": "T48096107P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 25010541,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "d5e3608a-6f24-49e5-a9db-0dbe584c5b2e",
+          "sent_offset_ns": 209
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "f6f260d5-26a3-4531-9626-6c282d4afe1a",
+          "sent_offset_ns": 13291792,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "2b95dfc2-ea25-488e-97a5-524c041bea46",
+          "sent_offset_ns": 17173875,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "8977bfa3-e26a-4def-ade8-d364bd0615f6",
+          "sent_offset_ns": 21126584,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "c9205daf-406b-40cc-8df1-184d5985a13c",
+          "sent_offset_ns": 25010750,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 8,
+      "promo_code": "T48096108P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 24601333,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "3aaa148d-8671-445c-96f2-c14fbd3f61d8",
+          "sent_offset_ns": 208
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "da4141db-7a8b-4130-98ef-2bb16cf60b14",
+          "sent_offset_ns": 13338625,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "a2258d0f-a2f9-4d23-a670-a0de37c6e1f5",
+          "sent_offset_ns": 17539333,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "afe138ac-285e-4d5a-b29b-a75406e905fa",
+          "sent_offset_ns": 21002083,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "4873af60-4191-4ec8-8074-2d45b6386cab",
+          "sent_offset_ns": 24601541,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 9,
+      "promo_code": "T48096109P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 25666833,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "34d8dd9d-4257-4f71-9165-8ccacebc7b97",
+          "sent_offset_ns": 125
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "e835b528-05ca-438c-90f4-862605b99fce",
+          "sent_offset_ns": 14141250,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "bc665bc8-16b8-4d6f-81b7-4ab670886d41",
+          "sent_offset_ns": 18193541,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "37e969f5-37f0-46c3-b184-08a5ec4dd932",
+          "sent_offset_ns": 21944750,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "b323d821-e8eb-4b5f-a855-b55a261d939b",
+          "sent_offset_ns": 25666958,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 10,
+      "promo_code": "T48096110P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 25533000,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "34e2d153-3db1-4207-816e-e1e6914d5813",
+          "sent_offset_ns": 208
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "296e2de3-a602-44e9-b87f-398b7b330cc4",
+          "sent_offset_ns": 14584542,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "68b29a4c-4155-46e6-8ea8-759943e6ef75",
+          "sent_offset_ns": 18449667,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "cd79481b-3170-4385-b661-e49d41cab587",
+          "sent_offset_ns": 22032542,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "c6a4f0f3-7c47-4a33-aa99-a9ae98b13be6",
+          "sent_offset_ns": 25533208,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 11,
+      "promo_code": "T48096111P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 23335708,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "4fa63659-64b1-4591-b16f-075cb607e457",
+          "sent_offset_ns": 208
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "c5f3ed2f-4ea4-4bec-a29d-41c612e9fd84",
+          "sent_offset_ns": 12641875,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "e8c9dd83-9381-403a-ae9b-02cad1cdb9b6",
+          "sent_offset_ns": 16097916,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "6c9bfd56-8843-4914-9032-7dc9842b0dd6",
+          "sent_offset_ns": 19587333,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "0375ac13-fe6d-4608-9e49-3e9bf4f4bd4a",
+          "sent_offset_ns": 23335916,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 12,
+      "promo_code": "T48096112P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 26619917,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "5bfcb9b9-f84c-4725-982c-b4a53b0f88e6",
+          "sent_offset_ns": 333
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "41de4067-b4e7-4634-b5c3-2188bdbcb50c",
+          "sent_offset_ns": 15701375,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "d4870d21-5c23-4865-941d-9f61a223293c",
+          "sent_offset_ns": 19572083,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "3f40f81c-069c-433e-b3b0-3bf5776301a6",
+          "sent_offset_ns": 23191417,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "37cd2e56-9169-422c-968a-2c1f694eae47",
+          "sent_offset_ns": 26620250,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 13,
+      "promo_code": "T48096113P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 23745417,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "c5344810-6325-4a52-958b-40536515c831",
+          "sent_offset_ns": 416
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "8dd96ade-8e84-4ebe-84c4-32a7adb708e2",
+          "sent_offset_ns": 13287125,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "ab8171ec-7168-435a-b6b7-4b8e6f67536e",
+          "sent_offset_ns": 16933458,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "23fbe356-b0d1-4434-87b2-eec7e0680b26",
+          "sent_offset_ns": 20421166,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "039f31eb-391d-47e5-a803-347d047d5b7f",
+          "sent_offset_ns": 23745833,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 14,
+      "promo_code": "T48096114P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 23629000,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "acb44c41-5f9e-4a22-aa15-7a5679021855",
+          "sent_offset_ns": 166
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "903002fb-7ac0-4bcd-abf9-d1d95f7f4789",
+          "sent_offset_ns": 13292916,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "b687e18f-a2f3-4295-aab3-4172967e60da",
+          "sent_offset_ns": 16903958,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "3e918619-1654-4c0e-8df0-d5c56bbb4a75",
+          "sent_offset_ns": 20461166,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "cf6552dd-651b-44dd-a2b4-7e5ee2afdd63",
+          "sent_offset_ns": 23629166,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 15,
+      "promo_code": "T48096115P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 27861250,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "39f44571-3cae-4e16-a449-d888ea76c212",
+          "sent_offset_ns": 292
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "bb0db1ca-e21b-4bc0-b462-b3610e4499a9",
+          "sent_offset_ns": 14922375,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "b1bcc2ea-b5de-4bc8-87e7-339dd13f7dac",
+          "sent_offset_ns": 19248292,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "89ee4478-dd7f-4ab3-8730-eb855572704a",
+          "sent_offset_ns": 23624125,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "8744a0ed-acf5-4711-a12f-2d7253900666",
+          "sent_offset_ns": 27861542,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 16,
+      "promo_code": "T48096116P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 24632584,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "59e501ed-5a72-46d4-a2aa-751591061cf4",
+          "sent_offset_ns": 125
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "c12236d6-52a8-4b51-bc68-2e3fd2aa11ad",
+          "sent_offset_ns": 13566750,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "9465266e-f0d1-4e37-9f96-a2d0ed6ba798",
+          "sent_offset_ns": 17644792,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "0e1a8312-d748-49e3-9a1e-4c16ada9cda4",
+          "sent_offset_ns": 21124500,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "363126a3-42f6-4de0-9cf1-d036f7eb23fd",
+          "sent_offset_ns": 24632709,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 17,
+      "promo_code": "T48096117P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 24582625,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "ef27f82a-68ef-4f71-ae7d-3c7951c07315",
+          "sent_offset_ns": 208
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "4804e104-5f54-4eaa-b80c-31909b0a64a6",
+          "sent_offset_ns": 13519875,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "b3d9334a-8af9-4a3f-9932-1e348290c4f6",
+          "sent_offset_ns": 17432500,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "b331aa6e-7965-4151-86c8-696e77f85ef7",
+          "sent_offset_ns": 21041083,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "1fcbedd5-243f-4927-ba8f-424fa774a628",
+          "sent_offset_ns": 24582833,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 18,
+      "promo_code": "T48096118P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 35824375,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "41333bac-a1ad-450a-86ca-18ce0bc48fe8",
+          "sent_offset_ns": 42
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "91eb97a5-227c-4aac-a824-c5a780f2e6a2",
+          "sent_offset_ns": 23565208,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "4a707783-39de-4708-b6cc-bce86da93d2e",
+          "sent_offset_ns": 28100458,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "a135630f-f500-4c88-b1e7-b7321368fbf4",
+          "sent_offset_ns": 32250208,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "5aa47f4c-81a0-45c7-a835-bf15854e3c34",
+          "sent_offset_ns": 35824417,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 19,
+      "promo_code": "T48096119P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 26759542,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "cc035400-798e-4bbe-b0c5-930b14589b8d",
+          "sent_offset_ns": 166
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "741bec5f-4db4-49c5-a0d7-5be7bdc7e068",
+          "sent_offset_ns": 14510041,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "dad6a9fb-70c6-4629-9b63-64d3690e9902",
+          "sent_offset_ns": 18757125,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "4f28ca9a-11ec-4f9c-92fd-19e7f1d1600a",
+          "sent_offset_ns": 23015875,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "7abe4122-2a0f-4aa6-9554-dce489436f6c",
+          "sent_offset_ns": 26759708,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    },
+    {
+      "trial": 20,
+      "promo_code": "T48096120P",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 24551291,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "e86961f1-02cb-40c3-870a-551b8d45e625",
+          "sent_offset_ns": 334
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "f15a7a04-b84f-43c6-b37c-59b98cb368d2",
+          "sent_offset_ns": 13125875,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "f8a9f5c5-b0fb-43f4-98ca-1ab648469fa1",
+          "sent_offset_ns": 17215417,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "3c47b249-e047-4206-8879-ad7c2e3ff500",
+          "sent_offset_ns": 20835750,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "reservation_id": "fef6d92b-68af-4ab8-9a66-b34a66f2b245",
+          "sent_offset_ns": 24551625,
+          "error": "{\"value\":{\"success\":false,\"redirect\":false,\"redirectUrl\":null,\"failure\":true,\"gatewayIdOrNull\":null},\"warnings\":[],\"success\":false,\"errorCount\":1,\"validationErrors\":[{\"fieldName\":\"paymentForm\",\"code\":"
+        }
+      ]
+    }
+  ],
+  "stage": "confirm",
+  "trials": 20,
+  "unverified": 0,
+  "violations": 0
+}

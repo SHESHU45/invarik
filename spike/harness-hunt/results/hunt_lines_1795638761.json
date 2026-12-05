@@ -1,0 +1,52 @@
+[
+  {
+    "Scenario": "lines",
+    "Invariant": "N adds of the same variant to one cart ⇒ exactly 1 line for that variant AND its quantity == N",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 2,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "ConTrials": 2,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "lines=1 quantity=5 successful_adds=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "lines=1 quantity=5 successful_adds=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "lines=1 quantity=5 successful_adds=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 152792
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "lines=1 quantity=5 successful_adds=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 94167
+      }
+    ]
+  }
+]

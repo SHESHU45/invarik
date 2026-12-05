@@ -1,0 +1,66 @@
+{
+  "base": "http://localhost:8081",
+  "label": "fixed",
+  "mode": "concurrent",
+  "n": 5,
+  "results": [
+    {
+      "trial": 1,
+      "promo_code": "T57797001F",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 0,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "cd85bcda-fc9d-4eba-ba3f-f59082eabe4f",
+          "sent_offset_ns": 1250
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "promo_code": "T57797002F",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 0,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "1b28ff56-5956-47aa-870d-67e1004fc2c9",
+          "sent_offset_ns": 1000
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "promo_code": "T57797003F",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "unverified": false,
+      "send_spread_ns": 0,
+      "buyers": [
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "13c0b545-00d2-4462-9b8e-e02957dcaa7c",
+          "sent_offset_ns": 1125
+        }
+      ]
+    }
+  ],
+  "stage": "confirm",
+  "trials": 3,
+  "unverified": 0,
+  "violations": 0
+}

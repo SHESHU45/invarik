@@ -1,0 +1,375 @@
+[
+  {
+    "Scenario": "paid_topup_dup",
+    "Invariant": "paid top-up of 10 credits, N concurrent 'invoice paid' updates ⇒ balance == ledger == 10 (credited once)",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "Trials": 20,
+    "Seq": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      }
+    ],
+    "Con": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 118750
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 78125
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 61250
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 65833
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 188459
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 134750
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 94500
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 167958
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 277042
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 159917
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 161459
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 148375
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 94209
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 66750
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 148459
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 128042
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 198666
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 380459
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 343500
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 76167
+      }
+    ]
+  }
+]

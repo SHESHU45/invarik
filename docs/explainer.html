@@ -1,0 +1,450 @@
+<title>Invarik Explained</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one reading column (~68ch) with full-bleed bands for the story, the flow and the architecture.
+   Identity: crash-test lab — ink, paper, test-yellow marker (used sparingly), red = broke, green = held. */
+:root {
+  --paper: #f7f7f4;
+  --surface: #ffffff;
+  --ink: #15171c;
+  --muted: #5b606b;
+  --line: #dcdcd5;
+  --marker: #f2c200;        /* crash-test yellow */
+  --marker-ink: #15171c;    /* text on yellow */
+  --broke: #c8322b;
+  --broke-soft: #fbe9e7;
+  --held: #1f7a4d;
+  --held-soft: #e5f3ec;
+  --warn: #9a6a00;
+  --warn-soft: #fbf1d6;
+  --unk: #4a5568;
+  --unk-soft: #eceef2;
+  --code-bg: #15171c;
+  --code-fg: #e8e8e2;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121419; --surface: #1a1d24; --ink: #ecece6; --muted: #a3a8b3; --line: #2d313b;
+    --marker: #f2c200; --marker-ink: #15171c;
+    --broke: #ff7a70; --broke-soft: #3a1d1b; --held: #5fd39a; --held-soft: #15301f;
+    --warn: #f0c35a; --warn-soft: #3a2f12; --unk: #b4bccb; --unk-soft: #252a33;
+    --code-bg: #0b0c10; --code-fg: #e8e8e2; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #121419; --surface: #1a1d24; --ink: #ecece6; --muted: #a3a8b3; --line: #2d313b;
+  --marker: #f2c200; --marker-ink: #15171c;
+  --broke: #ff7a70; --broke-soft: #3a1d1b; --held: #5fd39a; --held-soft: #15301f;
+  --warn: #f0c35a; --warn-soft: #3a2f12; --unk: #b4bccb; --unk-soft: #252a33;
+  --code-bg: #0b0c10; --code-fg: #e8e8e2; color-scheme: dark;
+}
+
+body { background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.6; }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.prose { max-width: 68ch; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; text-wrap: balance; margin: 0; }
+h2 { font-size: clamp(1.6rem, 3.2vw, 2.1rem); }
+h3 { font-size: 1.15rem; }
+p { margin: 0; }
+a { color: inherit; }
+code, .mono { font-family: var(--font-mono); font-size: 0.88em; }
+.eyebrow { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+section { padding-block: clamp(48px, 8vw, 80px); border-top: 1px solid var(--line); }
+section .head { display: grid; gap: 10px; margin-bottom: 28px; }
+.stack { display: grid; gap: 16px; }
+
+/* Hero */
+.hero { padding-block: clamp(48px, 9vw, 96px) clamp(40px, 7vw, 72px); }
+.hero .stamp { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.target { width: 22px; height: 22px; border-radius: 50%; flex: none;
+  background: conic-gradient(var(--marker) 0 25%, var(--ink) 0 50%, var(--marker) 0 75%, var(--ink) 0); }
+.hero h1 { font-size: clamp(2.6rem, 7vw, 4.4rem); margin-top: 18px; letter-spacing: -0.02em; }
+.hero h1 .hl { background: linear-gradient(transparent 62%, var(--marker) 62%, var(--marker) 92%, transparent 92%); }
+.hero .lede { font-size: 1.2rem; margin-top: 20px; max-width: 60ch; color: var(--ink); }
+.thirty { margin-top: 32px; padding: 20px 22px; background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--marker); border-radius: 4px; max-width: 70ch; }
+.thirty .eyebrow { margin-bottom: 8px; }
+
+/* Race story */
+.race { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.lane-box { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 18px; display: grid; gap: 14px; min-width: 0; }
+.lane-box h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.lane-box h3 small { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 400; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+.timeline { display: grid; grid-template-columns: 52px 1fr 1fr; gap: 6px 8px; font-size: 0.92rem; }
+.timeline .t { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); padding-top: 8px; }
+.timeline .who { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+.ev { padding: 7px 10px; border-radius: 4px; background: var(--paper); border: 1px solid var(--line); min-width: 0; }
+.ev.idle { visibility: hidden; }
+.ev.ok { background: var(--held-soft); border-color: transparent; }
+.ev.bad { background: var(--broke-soft); border-color: transparent; }
+.outcome { display: flex; gap: 10px; align-items: center; font-weight: 600; padding-top: 4px; border-top: 1px dashed var(--line); }
+.dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.dot.held { background: var(--held); } .dot.broke { background: var(--broke); }
+
+/* Tables */
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+td strong { font-weight: 600; }
+
+/* Pull quote */
+.pull { font-family: var(--font-display); font-size: clamp(1.25rem, 2.6vw, 1.6rem); line-height: 1.3; padding-left: 18px; border-left: 4px solid var(--ink); max-width: 46ch; }
+
+/* Definition */
+.oneliner { font-size: 1.25rem; font-weight: 500; line-height: 1.5; padding: 24px; background: var(--ink); color: var(--paper); border-radius: 6px; max-width: 72ch; }
+.oneliner b { color: var(--marker); font-weight: 600; }
+.terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 24px; }
+.term { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px; display: grid; gap: 6px; align-content: start; }
+.term .name { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; }
+.term .ex { font-size: 0.88rem; color: var(--muted); }
+
+/* Flow */
+.flow { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: step; }
+.flow li { display: grid; grid-template-columns: 44px 1fr; gap: 16px; position: relative; padding-bottom: 22px; }
+.flow li::before { counter-increment: step; content: counter(step); width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  font-family: var(--font-display); font-weight: 700; background: var(--surface); border: 2px solid var(--ink); z-index: 1; }
+.flow li:not(:last-child)::after { content: ""; position: absolute; left: 21px; top: 44px; bottom: 0; width: 2px; background: var(--line); }
+.flow li.attack::before { background: var(--marker); color: var(--marker-ink); border-color: var(--marker); }
+.flow .body { display: grid; gap: 4px; padding-top: 8px; min-width: 0; }
+.flow h3 { font-size: 1.08rem; }
+.flow p { color: var(--muted); }
+.burst-viz { display: flex; gap: 6px; align-items: center; margin-top: 6px; flex-wrap: wrap; }
+.burst-viz span { font-family: var(--font-mono); font-size: 0.72rem; padding: 3px 7px; border-radius: 3px; background: var(--ink); color: var(--paper); }
+.burst-viz em { font-style: normal; font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); }
+
+pre.out { background: var(--code-bg); color: var(--code-fg); padding: 18px 20px; border-radius: 6px; overflow-x: auto; font-family: var(--font-mono); font-size: 0.85rem; line-height: 1.55; margin: 8px 0 0; }
+pre.out .v { color: #ff8a80; font-weight: 600; } pre.out .g { color: #7ee2a8; } pre.out .d { color: #9aa0ab; }
+
+/* Verdicts */
+.verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.vcard { border-radius: 6px; padding: 18px; display: grid; gap: 8px; align-content: start; border: 1px solid var(--line); background: var(--surface); }
+.vcard .badge { justify-self: start; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; padding: 4px 8px; border-radius: 3px; }
+.vcard.held .badge { background: var(--held-soft); color: var(--held); }
+.vcard.broke .badge { background: var(--broke-soft); color: var(--broke); }
+.vcard.review .badge { background: var(--warn-soft); color: var(--warn); }
+.vcard.unk .badge { background: var(--unk-soft); color: var(--unk); }
+.vcard .act { font-size: 0.88rem; color: var(--muted); }
+.vcard .act b { color: var(--ink); font-weight: 600; }
+
+/* Architecture */
+.arch { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 16px 24px; align-items: stretch; }
+.pipe { display: grid; gap: 10px; }
+.node { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; display: grid; gap: 2px; }
+.node .n { font-family: var(--font-display); font-weight: 700; }
+.node .d { font-size: 0.88rem; color: var(--muted); }
+.arrow { text-align: center; color: var(--muted); font-family: var(--font-mono); font-size: 0.8rem; line-height: 1; }
+.runner { border: 2px solid var(--ink); border-radius: 8px; padding: 14px; display: grid; gap: 10px; }
+.runner .label { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.runner .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.runner .steps div { text-align: center; padding: 10px 6px; border-radius: 4px; background: var(--paper); border: 1px solid var(--line); font-weight: 600; font-size: 0.9rem; }
+.runner .steps .hot { background: var(--marker); color: var(--marker-ink); border-color: var(--marker); }
+.side { display: grid; gap: 10px; align-content: center; }
+.side .node { border-style: dashed; }
+.side .conn { font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); text-align: center; }
+.parts td:first-child { white-space: nowrap; font-weight: 600; }
+.analogy { color: var(--muted); font-style: italic; }
+
+.safety { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 24px; }
+.safety div { padding: 16px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); }
+.safety b { display: block; font-family: var(--font-display); margin-bottom: 4px; }
+
+/* Roadmap */
+.road { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+.road div { padding: 18px; border-top: 4px solid var(--line); display: grid; gap: 6px; align-content: start; }
+.road div:first-child { border-top-color: var(--marker); }
+.road .when { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+.road .what { font-weight: 600; }
+
+/* Not-list */
+.nots { display: grid; gap: 14px; }
+.nots div { display: grid; grid-template-columns: 28px 1fr; gap: 12px; }
+.nots .x { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--unk-soft); color: var(--unk); font-weight: 700; font-family: var(--font-mono); }
+
+footer { padding-block: 40px 64px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.88rem; }
+
+@media (max-width: 720px) {
+  .arch { grid-template-columns: 1fr; }
+  .runner .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .road { grid-template-columns: 1fr; }
+  .timeline { grid-template-columns: 40px 1fr 1fr; font-size: 0.85rem; }
+}
+:focus-visible { outline: 3px solid var(--marker); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+
+<main>
+  <div class="wrap">
+    <header class="hero">
+      <div class="stamp"><span class="target" aria-hidden="true"></span>Invarik · explained simply</div>
+      <h1>A <span class="hl">crash test</span> for your data.</h1>
+      <p class="lede">Apps quietly break their own rules when requests arrive at the same moment: the last item sold twice,
+        a single-use coupon used five times, a payment credited twice. Invarik finds that before customers do.</p>
+      <div class="thirty">
+        <div class="eyebrow">The 30-second version</div>
+        <p>Apps break their own rules when requests arrive at the same moment. Normal tests and code review miss it, and
+          AI-written code makes it more common. Invarik writes the rules down, attacks the app with perfectly simultaneous
+          requests, compares that with a one-at-a-time run, and reports proof: either “the rule held” or “here are the rows
+          that broke it.”</p>
+      </div>
+    </header>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">The problem</div>
+        <h2>The last concert ticket, sold twice</h2>
+        <p class="prose">A shop has one ticket left. Its code does what any careful developer writes: first check
+          “is a ticket left?”, then “sell it”. Here is what happens to two buyers, Asha and Ben.</p>
+      </div>
+      <div class="race">
+        <div class="lane-box">
+          <h3>One at a time <small>how tests run</small></h3>
+          <div class="timeline">
+            <div></div><div class="who">Asha</div><div class="who">Ben</div>
+            <div class="t">0 ms</div><div class="ev">Any left? <b>Yes, 1</b></div><div class="ev idle">.</div>
+            <div class="t">1 ms</div><div class="ev ok">Sell it ✓</div><div class="ev idle">.</div>
+            <div class="t">2 ms</div><div class="ev idle">.</div><div class="ev">Any left? <b>No</b></div>
+            <div class="t">3 ms</div><div class="ev idle">.</div><div class="ev">“Sold out”</div>
+          </div>
+          <div class="outcome"><span class="dot held"></span>1 seat, 1 ticket sold. Correct.</div>
+        </div>
+        <div class="lane-box">
+          <h3>At the same moment <small>how real traffic arrives</small></h3>
+          <div class="timeline">
+            <div></div><div class="who">Asha</div><div class="who">Ben</div>
+            <div class="t">0 ms</div><div class="ev">Any left? <b>Yes, 1</b></div><div class="ev">Any left? <b>Yes, 1</b></div>
+            <div class="t">1 ms</div><div class="ev bad">Sell it ✓</div><div class="ev bad">Sell it ✓</div>
+          </div>
+          <div class="outcome"><span class="dot broke"></span>1 seat, 2 tickets sold. Broken.</div>
+        </div>
+      </div>
+      <p class="prose" style="margin-top:24px">Both buyers checked before either one bought. The code is correct line by
+        line, yet the result is wrong. This is a <strong>race condition</strong>.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">It's everywhere money or stock moves</div>
+        <h2>Same mistake, many costumes</h2>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>The rule</th><th>What happens when requests arrive together</th></tr></thead>
+          <tbody>
+            <tr><td>A “use once” coupon is used once</td><td>5 people use it at the same instant → <strong>5 discounts</strong></td></tr>
+            <tr><td>A payment confirmation credits a wallet once</td><td>The payment provider sends it twice → <strong>credited twice</strong></td></tr>
+            <tr><td>1 item in stock means 1 order</td><td><strong>2 orders</strong>; one customer gets a cancellation email</td></tr>
+            <tr><td>One account per email</td><td>Double-click on “Sign up” → <strong>two accounts</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="stack" style="margin-top:28px">
+        <h3>Why nobody catches it</h3>
+        <ul class="prose" style="margin:0;padding-left:1.2em;display:grid;gap:6px">
+          <li><strong>The code looks right</strong> when you read it.</li>
+          <li><strong>Normal tests do one thing at a time</strong>, so they never see it.</li>
+          <li><strong>Real traffic is simultaneous</strong>: double-clicks, retries, mobile networks, payment webhooks, background jobs.</li>
+          <li>It is usually found by <strong>customers and accountants</strong>, weeks later.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Why now</div>
+        <h2>AI writes more of the code. These bugs slip through review.</h2>
+      </div>
+      <div class="stack prose">
+        <p>More code ships, faster, and human review can't keep up. Race conditions are exactly the kind of bug a reviewer
+          approves, because every line looks fine.</p>
+        <p>A real example we found: the e-commerce platform Saleor keeps instructions for AI coding assistants in its own
+          repository, telling them never to “check, then act”. Its latest release still has two check-then-act bugs. One lets
+          a <strong>single-use discount code be used by everyone who checks out at the same moment</strong>.</p>
+      </div>
+      <p class="pull" style="margin-top:28px">Writing a rule down doesn't enforce it. Testing it does.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">What Invarik does</div>
+        <h2>One sentence</h2>
+      </div>
+      <p class="oneliner">Invarik writes down <b>the rules your data must never break</b>, attacks your app the way real
+        traffic does (<b>many requests at the exact same moment</b>), and <b>checks the database to prove</b> the rules still hold.</p>
+      <div class="terms" aria-label="Five words you need">
+        <div class="term"><div class="eyebrow">Rule · “invariant”</div><div class="name">Something data must never break</div><div class="ex">“A coupon with limit 1 is used at most once.”</div></div>
+        <div class="term"><div class="eyebrow">Scenario</div><div class="name">The recipe for one test</div><div class="ex">“Create a coupon, then 5 users redeem it at once.”</div></div>
+        <div class="term"><div class="eyebrow">Burst</div><div class="name">Requests released together</div><div class="ex">5 “redeem” requests, sent within microseconds</div></div>
+        <div class="term"><div class="eyebrow">Oracle run</div><div class="name">The same test, one at a time</div><div class="ex">The reference for “correct behaviour”</div></div>
+        <div class="term"><div class="eyebrow">Verdict</div><div class="name">The result, with proof</div><div class="ex"><code>VIOLATED</code>: the coupon was used 4 times</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">The full flow</div>
+        <h2>One test, start to finish</h2>
+        <p class="prose">Running example: a coupon that may be used only once.</p>
+      </div>
+      <ol class="flow">
+        <li><div class="body"><h3>Write the rule</h3><p>As a database question that lists rule-breakers: “show every coupon used more times than its limit”. An empty answer means the rule held.</p></div></li>
+        <li><div class="body"><h3>Prepare</h3><p>Through the app's normal API, create a brand-new coupon with limit 1. A fresh one every time, so tests never touch each other or real data.</p></div></li>
+        <li class="attack"><div class="body"><h3>Attack</h3><p>Hold 5 “redeem” requests until all are ready, then release them together.</p>
+          <div class="burst-viz" aria-label="Five requests leaving together"><span>redeem</span><span>redeem</span><span>redeem</span><span>redeem</span><span>redeem</span><em>left within 17 µs of each other (measured)</em></div></div></li>
+        <li><div class="body"><h3>Wait</h3><p>Some apps finish work in the background, like crediting a wallet a moment later. Invarik waits until the database stops changing.</p></div></li>
+        <li><div class="body"><h3>Check the database</h3><p>Ask the rule's question in read-only mode; Invarik never changes your data while judging. Answer: “coupon c-42: limit 1, used 4 times”.</p></div></li>
+        <li><div class="body"><h3>Compare with one at a time</h3><p>Run the exact same recipe with the requests sent one after another. There, the coupon is used once and the rest are politely refused. So the app's logic is right, and only simultaneous traffic breaks it.</p></div></li>
+        <li><div class="body"><h3>Verdict and evidence</h3><p>Repeat steps 2–6 many times (20 by default), because races don't happen every single time. Then report:</p>
+<pre class="out">testapp.coupon_limit  →  <span class="v">VIOLATED</span>
+  one at a time:  rule held in <span class="g">20/20</span> runs
+  all at once:    rule broke in <span class="v">20/20</span> runs
+  example:        coupon c-42 → limit 1, used 4 times
+  <span class="d">evidence:       run.json (every request, timing, and the rule-breaking rows)</span></pre></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Why compare with one at a time</div>
+        <h2>Four verdicts, no false comfort</h2>
+        <p class="prose">The comparison is what makes a result trustworthy. A testing tool that cries wolf, or quietly passes
+          when it tested nothing, is worse than no tool. We hit both traps during research and built guards against them.</p>
+      </div>
+      <div class="verdicts">
+        <div class="vcard held"><span class="badge">NO_VIOLATION_FOUND</span><p>Attacked many times; the rule always held.</p><p class="act"><b>Do:</b> ship.</p></div>
+        <div class="vcard broke"><span class="badge">VIOLATED</span><p>Fine one at a time, broken when simultaneous. A real race bug.</p><p class="act"><b>Do:</b> fix before shipping.</p></div>
+        <div class="vcard review"><span class="badge">INVARIANT_NEEDS_REVIEW</span><p>Broken even one at a time. The rule is wrong, or it's an ordinary logic bug.</p><p class="act"><b>Do:</b> check the rule. Never reported as a race.</p></div>
+        <div class="vcard unk"><span class="badge">UNVERIFIED</span><p>The test never really ran: login failed, nothing succeeded, or it checked too early.</p><p class="act"><b>Do:</b> fix the setup. Never counted as a pass.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Architecture</div>
+        <h2>How the parts fit</h2>
+      </div>
+      <div class="arch">
+        <div class="pipe">
+          <div class="node"><span class="n">Scenario file</span><span class="d">The recipe and the rules, in short readable text</span></div>
+          <div class="arrow">↓</div>
+          <div class="node"><span class="n">Validator</span><span class="d">Catches mistakes before anything runs</span></div>
+          <div class="arrow">↓</div>
+          <div class="runner">
+            <span class="label">Runner · repeats for every trial</span>
+            <div class="steps"><div>Prepare</div><div class="hot">Burst</div><div>Wait</div><div>Judge</div></div>
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node"><span class="n">Verdict engine</span><span class="d">One at a time vs all at once → one of four verdicts</span></div>
+          <div class="arrow">↓</div>
+          <div class="node"><span class="n">Report + evidence file</span><span class="d">Human summary plus every request, timing and rule-breaking row</span></div>
+          <div class="arrow">↓</div>
+          <div class="node"><span class="n">Pass / fail in CI</span><span class="d">Blocks a risky change before it ships</span></div>
+        </div>
+        <div class="side" aria-label="What the runner talks to">
+          <div class="conn">Prepare + Burst send HTTP requests to</div>
+          <div class="node"><span class="n">Your app</span><span class="d">A test environment</span></div>
+          <div class="conn">which writes to</div>
+          <div class="node"><span class="n">Your database</span><span class="d">Judge only asks read-only questions</span></div>
+        </div>
+      </div>
+
+      <div class="table-scroll" style="margin-top:32px">
+        <table class="parts">
+          <thead><tr><th>Part</th><th>Job</th><th>Like</th></tr></thead>
+          <tbody>
+            <tr><td>Scenario file</td><td>Describes the test: what to set up, what to fire, which rules to check.</td><td class="analogy">The recipe</td></tr>
+            <tr><td>Validator</td><td>Checks the recipe first: typos, undefined values, unsafe database queries, secrets written into files.</td><td class="analogy">Spell-checker</td></tr>
+            <tr><td>Runner</td><td>Prepares fresh data, fires the burst, waits for the app to settle, asks the database.</td><td class="analogy">Crash-test machine</td></tr>
+            <tr><td>Burst engine</td><td>Holds all requests back, releases them together, measures how close together they left.</td><td class="analogy">Starting pistol</td></tr>
+            <tr><td>Judge</td><td>Runs each rule's question on a read-only snapshot of the database.</td><td class="analogy">Inspector with a clipboard</td></tr>
+            <tr><td>Verdict engine</td><td>Compares one at a time with all at once and picks the verdict.</td><td class="analogy">Referee</td></tr>
+            <tr><td>Report</td><td>Summary plus a full evidence file.</td><td class="analogy">Crash-test video</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="safety">
+        <div><b>Test environments only</b>Runs against local or explicitly allowed servers. It refuses public servers by default.</div>
+        <div><b>Read-only judging</b>Checking the rules never edits your data.</div>
+        <div><b>No secrets in files</b>Passwords and keys come from the environment and are blanked out in every report.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Where it runs</div>
+        <h2>Today, next, later</h2>
+      </div>
+      <div class="road">
+        <div><span class="when">Today</span><span class="what">A command-line tool</span><p>Run it on a laptop or in CI against a test environment.</p></div>
+        <div><span class="when">Next</span><span class="what">A check on every pull request</span><p>Including AI-written code and dependency upgrades.</p></div>
+        <div><span class="when">Later</span><span class="what">Your company's rulebook, enforced</span><p>One shared library of data rules; a guardrail for AI coding agents; monitoring in production.</p></div>
+      </div>
+      <p class="prose" style="margin-top:24px">The long-term idea: <strong>one place where a company's data rules live</strong>,
+        checked automatically against every change, whether a person or an AI wrote it.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Proof so far</div>
+        <h2>Tested on real, popular open-source apps</h2>
+        <p class="prose">Latest versions, no inside knowledge.</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>App</th><th>What it is</th><th>What we found</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Medusa</strong></td><td>Online-store platform</td><td>Cancel and ship the same order at once → a canceled order still marked shipped, or stock locked forever. A duplicate “ship” click ships an item twice. A duplicate “return received” counts stock twice.</td></tr>
+            <tr><td><strong>Saleor</strong></td><td>Online-store platform</td><td>A single-use discount used by every simultaneous checkout. The last item sold twice.</td></tr>
+            <tr><td><strong>Lago</strong></td><td>Billing platform</td><td>Nothing broke: well protected. Also valuable, as proof the protections work.</td></tr>
+            <tr><td><strong>alf.io</strong></td><td>Event ticketing</td><td>Reproduced a known promo-code security bug in 20 out of 20 tries.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="prose" style="margin-top:20px">Every finding held in the one-at-a-time run and broke only when simultaneous, so
+        each one is caused by simultaneous traffic, not by the test. Three look previously unreported (public issue
+        search; not yet reported to the projects).</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">What Invarik is not</div>
+        <h2>Three common mix-ups</h2>
+      </div>
+      <div class="nots">
+        <div><span class="x">×</span><p><strong>Not load testing.</strong> It doesn't flood your app with thousands of requests to see if it's slow. It sends a handful at the same instant to see if the data stays correct.</p></div>
+        <div><span class="x">×</span><p><strong>Not code review or a linter.</strong> It doesn't read your code; it tests what the running app actually does. One bug we reproduced had a lock in the code, just in the wrong place. A code reader would have approved it.</p></div>
+        <div><span class="x">×</span><p><strong>Not a replacement for your tests.</strong> It adds the one thing normal tests can't do: simultaneous traffic.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">Invarik · explainer, November 2026. Source: <span class="mono">docs/EXPLAINER.md</span></div>
+  </footer>
+</main>

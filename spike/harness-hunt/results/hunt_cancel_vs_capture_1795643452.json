@@ -1,0 +1,256 @@
+[
+  {
+    "Scenario": "cancel_vs_capture",
+    "Invariant": "admin cancel ‖ admin capture on the same order ⇒ a canceled order keeps no captured-but-unrefunded money",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 8,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "ConTrials": 8,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB0Z9G0EKV62FYYPGFG2X3 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB0Z8VEXCQH9BZMAA305CA",
+          "payment_id": "pay_01M8AB0Z9G0EKV62FYYPGFG2X3"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB0ZWCZ0M4E7SNCQ0QVK7G has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB0ZV7FG6EJDAJ4ZQKBH4T",
+          "payment_id": "pay_01M8AB0ZWCZ0M4E7SNCQ0QVK7G"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB10QKMRNHF5W62TGEX09W has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB10PBWH3ERFAH1R7B7KFA",
+          "payment_id": "pay_01M8AB10QKMRNHF5W62TGEX09W"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB11P2RR0GS70S4HVTCY06 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB11MSC77CM5H0DZDHR3Q5",
+          "payment_id": "pay_01M8AB11P2RR0GS70S4HVTCY06"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB12FAJ1Y1RK2JP0B1T90H has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB12ECQEFZZ9NDMA0XXMAZ",
+          "payment_id": "pay_01M8AB12FAJ1Y1RK2JP0B1T90H"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB13ARXKERSCNKC8G62V2Z has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB139F6413TMJ2QNKD1BS2",
+          "payment_id": "pay_01M8AB13ARXKERSCNKC8G62V2Z"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB14A6WVD4DJB9P584RXT3 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB1490CYP83XV344G38WJ6",
+          "payment_id": "pay_01M8AB14A6WVD4DJB9P584RXT3"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB159B454SHHVH2CHM546M has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB158ATAF27YVGNHCA78WA",
+          "payment_id": "pay_01M8AB159B454SHHVH2CHM546M"
+        }
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 1250,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB16393744WMTFH3054VGF has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB1621D0SK7C2GQH46P95H",
+          "payment_id": "pay_01M8AB16393744WMTFH3054VGF"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 750,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB16W1E3TJ3Q8XBJRCYRX8 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB16V5CC2ZF9X16JAQDRDM",
+          "payment_id": "pay_01M8AB16W1E3TJ3Q8XBJRCYRX8"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 1083,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB17JRRM474KNA4K1Q8VSE has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB17HE2H2YP9K37CMJPH00",
+          "payment_id": "pay_01M8AB17JRRM474KNA4K1Q8VSE"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 833,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB18C6WAE301Q1330VMW8W has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB18B9T4Z0N42R2G83646M",
+          "payment_id": "pay_01M8AB18C6WAE301Q1330VMW8W"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 833,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB18WXXMWRR4GXD5BW5W70 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB18W4PJ6642M1VCJ0GGGJ",
+          "payment_id": "pay_01M8AB18WXXMWRR4GXD5BW5W70"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 792,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB19D2E769WMYV2W0GD1S5 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB19C89E0RYD80Q2EBRPFH",
+          "payment_id": "pay_01M8AB19D2E769WMYV2W0GD1S5"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 791,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB1A0NXXPY92CRWVQ6DJ1H has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB19ZKECMS7HYYZKRR8YQV",
+          "payment_id": "pay_01M8AB1A0NXXPY92CRWVQ6DJ1H"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=0 refunded=0 payment_canceled=true",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 1083,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"The payment: pay_01M8AB1APW4BS54P57TQXW080J has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8AB1ANRXD0MGRWJHFZZ9PQP",
+          "payment_id": "pay_01M8AB1APW4BS54P57TQXW080J"
+        }
+      }
+    ]
+  }
+]

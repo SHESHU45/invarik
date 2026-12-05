@@ -1,0 +1,225 @@
+[
+  {
+    "Scenario": "voucher_limit",
+    "Invariant": "voucher usage limit 1, N paid checkouts with it complete ⇒ ≤ 1 order uses it AND code.used ≤ 1",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "ConViol": 7,
+    "ConUnv": 0,
+    "Trials": 10,
+    "Seq": [
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=1",
+        "Hist": {
+          "VOUCHER_NOT_APPLICABLE": 4,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":\"voucherCode\",\"code\":\"VOUCHER_NOT_APPLICABLE\",\"message\":\"Voucher not applicable\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=1",
+        "Hist": {
+          "VOUCHER_NOT_APPLICABLE": 4,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":\"voucherCode\",\"code\":\"VOUCHER_NOT_APPLICABLE\",\"message\":\"Voucher not applicable\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=1",
+        "Hist": {
+          "VOUCHER_NOT_APPLICABLE": 4,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":\"voucherCode\",\"code\":\"VOUCHER_NOT_APPLICABLE\",\"message\":\"Voucher not applicable\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=1",
+        "Hist": {
+          "VOUCHER_NOT_APPLICABLE": 4,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":\"voucherCode\",\"code\":\"VOUCHER_NOT_APPLICABLE\",\"message\":\"Voucher not applicable\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=1",
+        "Hist": {
+          "VOUCHER_NOT_APPLICABLE": 4,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":\"voucherCode\",\"code\":\"VOUCHER_NOT_APPLICABLE\",\"message\":\"Voucher not applicable\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=1",
+        "Hist": {
+          "VOUCHER_NOT_APPLICABLE": 4,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":\"voucherCode\",\"code\":\"VOUCHER_NOT_APPLICABLE\",\"message\":\"Voucher not applicable\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=1",
+        "Hist": {
+          "VOUCHER_NOT_APPLICABLE": 4,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":\"voucherCode\",\"code\":\"VOUCHER_NOT_APPLICABLE\",\"message\":\"Voucher not applicable\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=1",
+        "Hist": {
+          "VOUCHER_NOT_APPLICABLE": 4,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":\"voucherCode\",\"code\":\"VOUCHER_NOT_APPLICABLE\",\"message\":\"Voucher not applicable\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=1",
+        "Hist": {
+          "VOUCHER_NOT_APPLICABLE": 4,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":\"voucherCode\",\"code\":\"VOUCHER_NOT_APPLICABLE\",\"message\":\"Voucher not applicable\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=1",
+        "Hist": {
+          "VOUCHER_NOT_APPLICABLE": 4,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":\"voucherCode\",\"code\":\"VOUCHER_NOT_APPLICABLE\",\"message\":\"Voucher not applicable\"}]}},\"extensions\":{\"cost\":{\"requestedQueryCost\":0,\"maximumAvailable\":50000}}}"
+      }
+    ],
+    "Con": [
+      {
+        "Violated": true,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=2 code_used=2 completed=5",
+        "Hist": {
+          "ok": 5
+        },
+        "Spread": 75458,
+        "Err": ""
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=5",
+        "Hist": {
+          "ok": 5
+        },
+        "Spread": 52792,
+        "Err": ""
+      },
+      {
+        "Violated": true,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=2 code_used=2 completed=5",
+        "Hist": {
+          "ok": 5
+        },
+        "Spread": 89125,
+        "Err": ""
+      },
+      {
+        "Violated": true,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=2 code_used=2 completed=5",
+        "Hist": {
+          "ok": 5
+        },
+        "Spread": 129958,
+        "Err": ""
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=5",
+        "Hist": {
+          "ok": 5
+        },
+        "Spread": 209500,
+        "Err": ""
+      },
+      {
+        "Violated": true,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=2 code_used=2 completed=5",
+        "Hist": {
+          "ok": 5
+        },
+        "Spread": 99583,
+        "Err": ""
+      },
+      {
+        "Violated": true,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=2 code_used=2 completed=5",
+        "Hist": {
+          "ok": 5
+        },
+        "Spread": 248250,
+        "Err": ""
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=1 code_used=1 completed=5",
+        "Hist": {
+          "ok": 5
+        },
+        "Spread": 252708,
+        "Err": ""
+      },
+      {
+        "Violated": true,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=2 code_used=2 completed=5",
+        "Hist": {
+          "ok": 5
+        },
+        "Spread": 85250,
+        "Err": ""
+      },
+      {
+        "Violated": true,
+        "Unverif": false,
+        "Detail": "orders_with_voucher=2 code_used=2 completed=5",
+        "Hist": {
+          "ok": 5
+        },
+        "Spread": 262625,
+        "Err": ""
+      }
+    ]
+  }
+]

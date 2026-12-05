@@ -1,0 +1,415 @@
+[
+  {
+    "Scenario": "customer_create",
+    "Invariant": "N creates with the same external_id ⇒ \u003c= 1 live customer (and report 5xx = availability cost)",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "Trials": 20,
+    "Seq": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      }
+    ],
+    "Con": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 317792,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 161667,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 106375,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 111250,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 59542,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 78125,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 122375,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 448084,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 109125,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 134667,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 87666,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 112958,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 101917,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 125416,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 161792,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 54250,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 100917,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 120458,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 147541,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 131750,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      }
+    ]
+  }
+]

@@ -1,0 +1,455 @@
+[
+  {
+    "Scenario": "wallet_void",
+    "Invariant": "wallet with 10 credits, N voids of 10 ⇒ credits_balance \u003e= 0 AND credits voided \u003c= 10 AND balance == ledger",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "Trials": 20,
+    "Seq": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      }
+    ],
+    "Con": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 190791,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"amount_cents\":[\"exceeds_available_amount\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 172916,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 91375,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"amount_cents\":[\"exceeds_available_amount\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 165125,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 493166,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 115167,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 59334,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 329167,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 136875,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"amount_cents\":[\"exceeds_available_amount\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 96542,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 193084,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 136875,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"amount_cents\":[\"exceeds_available_amount\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 106167,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 168458,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"amount_cents\":[\"exceeds_available_amount\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 159875,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 107250,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"amount_cents\":[\"exceeds_available_amount\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 217541,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 120166,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"voided_credits\":[\"insufficient_credits\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 146250,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"amount_cents\":[\"exceeds_available_amount\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 voided=10.00",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 64875,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"amount_cents\":[\"exceeds_available_amount\"]}}"
+      }
+    ]
+  }
+]

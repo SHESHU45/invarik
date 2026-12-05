@@ -1,0 +1,94 @@
+[
+  {
+    "Scenario": "cancel_vs_capture",
+    "Invariant": "admin cancel ‖ admin capture on the same order ⇒ a canceled order keeps no captured-but-unrefunded money",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 3,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "ConTrials": 3,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=20 refunded=20 payment_canceled=false",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0,
+        "extra": {
+          "order_id": "order_01M8AB3VDC5QFGYK05PRD5E9SN",
+          "payment_id": "pay_01M8AB3VE9NW7C8QZG4KX1CQ3V"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=20 refunded=20 payment_canceled=false",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0,
+        "extra": {
+          "order_id": "order_01M8AB3VZ67V05DAVHGNVW1XMA",
+          "payment_id": "pay_01M8AB3W00MWAMSRADZJ55HBC0"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=20 refunded=20 payment_canceled=false",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0,
+        "extra": {
+          "order_id": "order_01M8AB3WMH3NZT64P9F4SWZ7QE",
+          "payment_id": "pay_01M8AB3WNTXRFNKXKE8QW94T58"
+        }
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=20 refunded=20 payment_canceled=true",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 16916,
+        "extra": {
+          "order_id": "order_01M8AB3XEXB9S8C7SHS4EV0ZSF",
+          "payment_id": "pay_01M8AB3XGCGKC0087TQ2XBEJP3"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=20 refunded=20 payment_canceled=true",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 14792,
+        "extra": {
+          "order_id": "order_01M8AB3Y9KJ2YM00E39KBXFQ94",
+          "payment_id": "pay_01M8AB3YAVTHXWPWVEXMC8VXKC"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled captured=20 refunded=20 payment_canceled=true",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 19417,
+        "extra": {
+          "order_id": "order_01M8AB3YV3Y00WA6H2HZX81N19",
+          "payment_id": "pay_01M8AB3YVXF8BQ0KNVQ001MEWS"
+        }
+      }
+    ]
+  }
+]

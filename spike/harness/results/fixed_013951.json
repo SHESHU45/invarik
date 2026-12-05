@@ -1,0 +1,132 @@
+{
+  "base": "http://localhost:8081",
+  "label": "fixed",
+  "n": 5,
+  "results": [
+    {
+      "trial": 1,
+      "promo_code": "T01395101F",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "send_spread_ns": 165958,
+      "buyers": [
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 500,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 40708,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 166458,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        },
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "45298ab8-0769-425e-9a47-128f6954a392",
+          "sent_offset_ns": 89583
+        },
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 750,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "promo_code": "T01395102F",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "send_spread_ns": 22500,
+      "buyers": [
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 23000,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        },
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "66676e6c-5b8e-40a0-a023-b602685c2ac1",
+          "sent_offset_ns": 500
+        },
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 9208,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 16833,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 4708,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "promo_code": "T01395103F",
+      "max_usage": 1,
+      "http_successes": 1,
+      "tickets_using_code": 1,
+      "violated": false,
+      "send_spread_ns": 18708,
+      "buyers": [
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 458,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        },
+        {
+          "status": 200,
+          "success": true,
+          "reservation_id": "ec6840fc-6d22-4ffb-b4bb-1f27fafd462c",
+          "sent_offset_ns": 8000
+        },
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 2125,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 19166,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        },
+        {
+          "status": 422,
+          "success": false,
+          "sent_offset_ns": 3583,
+          "error": "{\"value\":null,\"validationErrors\":[{\"fieldName\":\"reservationForm\",\"code\":\"error.STEP2_DISCOUNT_CODE_USAGE_EXCEEDED\",\"arguments\":null}],\"errorCount\":1,\"warnings\":"
+        }
+      ]
+    }
+  ],
+  "trials": 3,
+  "violations": 0
+}

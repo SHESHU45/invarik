@@ -1,0 +1,24 @@
+# testapp bug "dupcreate": account upsert looks up by external_id, then inserts; no unique index.
+# Expected: buggy VIOLATED, fixed NO_VIOLATION_FOUND (fixed keeps the same 200 contract via ON CONFLICT).
+name: testapp.account_dup
+description: Creating the same external account concurrently yields exactly one account.
+target:
+  base_url: ${TESTAPP_URL}
+  db: ${TESTAPP_DB}
+auth:
+  api: { header: Authorization, value: "Bearer ${TESTAPP_API_KEY}" }
+
+setup:
+  - set: { ext_id: "ext-{{ uniq }}" }     # one value per trial, shared by every actor
+
+burst:
+  actors: [2, 5]
+  step:
+    request: { auth: api, method: POST, path: /accounts, json: { external_id: "{{ .ext_id }}", name: Spike } }
+    success: { status: "200" }
+
+invariants:
+  - id: one-account-per-external-id
+    provenance: DB_SCHEMA
+    must_be_empty: select external_id, count(*) from accounts where external_id = :ext_id group by 1 having count(*) > 1
+    witness: select 1 from accounts where external_id = :ext_id

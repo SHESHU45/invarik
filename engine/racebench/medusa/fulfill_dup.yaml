@@ -1,0 +1,58 @@
+# Medusa 2.23.0 finding (spike/REPORT_hunt.md, round 2): the same 1-unit item fulfilled N times concurrently.
+# Hand harness: 20/20 concurrent vs 0/20 sequential at n=2; up to 4 fulfillments at n=5.
+name: medusa.fulfill_dup
+description: N admin fulfillments of the same 1-unit item must ship it at most once and deduct stock at most once.
+include: [steps.yaml]
+target:
+  base_url: ${MEDUSA_URL}
+  db: ${MEDUSA_DB_DSN}
+auth:
+  admin: { header: Authorization, value: "Bearer ${MEDUSA_ADMIN_TOKEN}" }
+  store: { header: x-publishable-api-key, value: "${MEDUSA_PK}" }
+
+setup:
+  - use: medusa.lookup
+  - sql: |
+      select v.id as variant_id from product_variant v
+      where v.deleted_at is null and v.manage_inventory order by v.created_at, v.id offset 4 limit 1
+    capture: { variant_id: variant_id }
+  - use: medusa.place_order
+    with: { variant_id: "{{ .variant_id }}", region_id: "{{ .region_id }}", shipping_option_id: "{{ .shipping_option_id }}" }
+  - snapshot:
+      stocked: |
+        select il.stocked_quantity from inventory_level il
+        join product_variant_inventory_item p on p.inventory_item_id = il.inventory_item_id and p.deleted_at is null
+        where p.variant_id = :variant_id and il.location_id = :location_id and il.deleted_at is null
+
+burst:
+  actors: [2, 5]
+  step:
+    request:
+      auth: admin
+      method: POST
+      path: "/admin/orders/{{ .order_id }}/fulfillments"
+      json: { items: [{ id: "{{ .item_id }}", quantity: 1 }], location_id: "{{ .location_id }}" }
+
+settle: { strategy: db_stable, timeout: 10s, stable: 500ms }
+
+invariants:
+  - id: unit-fulfilled-once
+    description: live fulfilled units for the order never exceed the 1 unit ordered
+    must_be_empty: |
+      select ofl.order_id, sum(fi.quantity) as fulfilled_units
+      from order_fulfillment ofl
+      join fulfillment f on f.id = ofl.fulfillment_id and f.deleted_at is null and f.canceled_at is null
+      join fulfillment_item fi on fi.fulfillment_id = f.id and fi.deleted_at is null
+      where ofl.order_id = :order_id and ofl.deleted_at is null
+      group by ofl.order_id having sum(fi.quantity) > 1
+    witness: select 1 from order_fulfillment where order_id = :order_id and deleted_at is null
+  - id: stock-deducted-once
+    description: stocked quantity drops by at most 1 (effect ledger, not the order's own bookkeeping)
+    must_be_empty: |
+      select :before.stocked - il.stocked_quantity as deducted from inventory_level il
+      join product_variant_inventory_item p on p.inventory_item_id = il.inventory_item_id and p.deleted_at is null
+      where p.variant_id = :variant_id and il.location_id = :location_id and il.deleted_at is null
+        and :before.stocked - il.stocked_quantity > 1
+    witness: select 1 from order_fulfillment where order_id = :order_id and deleted_at is null
+
+trials: 20

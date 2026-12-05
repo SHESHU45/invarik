@@ -1,0 +1,166 @@
+[
+  {
+    "Scenario": "complete_vs_add",
+    "Invariant": "complete ‖ add-to-cart on the same cart ⇒ order.total == authorized payment amount",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 5,
+    "ConViol": 0,
+    "ConUnv": 5,
+    "ConTrials": 5,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "order=true total=20.00 authorized=20.00 order_items=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 2
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cart cart_01M8A6R8QA4QDYV1QWY8DNBDY3 is already completed.\"}",
+        "extra": {
+          "cart_id": "cart_01M8A6R8QA4QDYV1QWY8DNBDY3",
+          "order_id": "order_01M8A6R95266NA2864G6CVEFB7"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "order=true total=20.00 authorized=20.00 order_items=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 2
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cart cart_01M8A6R98RFZNN7HPS1GCF818K is already completed.\"}",
+        "extra": {
+          "cart_id": "cart_01M8A6R98RFZNN7HPS1GCF818K",
+          "order_id": "order_01M8A6R9TC8VS2N9N5H4H41VSD"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "order=true total=20.00 authorized=20.00 order_items=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 2
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cart cart_01M8A6R9XRG239Z8MJYGGP0C8T is already completed.\"}",
+        "extra": {
+          "cart_id": "cart_01M8A6R9XRG239Z8MJYGGP0C8T",
+          "order_id": "order_01M8A6RA9W9YF72MD05RC2Z556"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "order=true total=20.00 authorized=20.00 order_items=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 2
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cart cart_01M8A6RACZQ140N9NAF03MAY70 is already completed.\"}",
+        "extra": {
+          "cart_id": "cart_01M8A6RACZQ140N9NAF03MAY70",
+          "order_id": "order_01M8A6RB1QK64QP2VDT4136RVW"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "order=true total=20.00 authorized=20.00 order_items=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 2
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cart cart_01M8A6RB5G80ER5XJJXBKC7B65 is already completed.\"}",
+        "extra": {
+          "cart_id": "cart_01M8A6RB5G80ER5XJJXBKC7B65",
+          "order_id": "order_01M8A6RBJ99KC14G02P7R4T6KP"
+        }
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": true,
+        "detail": "order=false total=0.00 authorized=0.00 order_items=0",
+        "status_histogram": {
+          "200": 2,
+          "400": 1
+        },
+        "spread_ns": 7125,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Payment sessions are required to complete cart\"}",
+        "extra": {
+          "cart_id": "cart_01M8A6RBMV85RSMR1G87T2PN4Q",
+          "order_id": ""
+        }
+      },
+      {
+        "violated": false,
+        "unverified": true,
+        "detail": "order=false total=0.00 authorized=0.00 order_items=0",
+        "status_histogram": {
+          "200": 2,
+          "400": 1
+        },
+        "spread_ns": 13834,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Payment sessions are required to complete cart\"}",
+        "extra": {
+          "cart_id": "cart_01M8A6RCNTEVQK3DJCJ3W4FCYM",
+          "order_id": ""
+        }
+      },
+      {
+        "violated": false,
+        "unverified": true,
+        "detail": "order=false total=0.00 authorized=0.00 order_items=0",
+        "status_histogram": {
+          "200": 2,
+          "400": 1
+        },
+        "spread_ns": 13458,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Payment sessions are required to complete cart\"}",
+        "extra": {
+          "cart_id": "cart_01M8A6RDNX5X3P91VTP6QHJH64",
+          "order_id": ""
+        }
+      },
+      {
+        "violated": false,
+        "unverified": true,
+        "detail": "order=false total=0.00 authorized=0.00 order_items=0",
+        "status_histogram": {
+          "200": 2,
+          "400": 1
+        },
+        "spread_ns": 7542,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Payment sessions are required to complete cart\"}",
+        "extra": {
+          "cart_id": "cart_01M8A6RF4676GNTPDAPXCM7CY1",
+          "order_id": ""
+        }
+      },
+      {
+        "violated": false,
+        "unverified": true,
+        "detail": "order=false total=0.00 authorized=0.00 order_items=0",
+        "status_histogram": {
+          "200": 2,
+          "400": 1
+        },
+        "spread_ns": 9375,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Payment sessions are required to complete cart\"}",
+        "extra": {
+          "cart_id": "cart_01M8A6RGDHWZVF03TZZ0BC47RN",
+          "order_id": ""
+        }
+      }
+    ]
+  }
+]

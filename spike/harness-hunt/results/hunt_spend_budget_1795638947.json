@@ -1,0 +1,82 @@
+[
+  {
+    "Scenario": "spend_budget",
+    "Invariant": "campaign SPEND budget limit=€1, 10% off a €10 item, N carts complete ⇒ budget.used \u003c= 1",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 3,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "ConTrials": 3,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 budget_used=1.00 limit=1.00",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Promotion usage exceeds the budget limit.\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 budget_used=1.00 limit=1.00",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Promotion usage exceeds the budget limit.\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 budget_used=1.00 limit=1.00",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Promotion usage exceeds the budget limit.\"}"
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 budget_used=1.00 limit=1.00",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 38458,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Promotion usage exceeds the budget limit.\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 budget_used=1.00 limit=1.00",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 32833,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Promotion usage exceeds the budget limit.\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "orders=1 budget_used=1.00 limit=1.00",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 29250,
+        "first_error": "{\"type\":\"not_allowed\",\"message\":\"Promotion usage exceeds the budget limit.\"}"
+      }
+    ]
+  }
+]

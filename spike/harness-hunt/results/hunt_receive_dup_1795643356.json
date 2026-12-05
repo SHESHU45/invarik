@@ -1,0 +1,576 @@
+[
+  {
+    "Scenario": "receive_dup",
+    "Invariant": "N confirmations of the same 1-unit return receipt ⇒ stock restocked \u003c= 1 AND received_quantity \u003c= 1",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 20,
+    "ConViol": 20,
+    "ConUnv": 0,
+    "ConTrials": 20,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXJ36ZDPEY95T5GANZYHQ",
+          "return_id": "return_01M8AAXJ6E8SKE5RQQDQ8QJ9SV"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXJRSW8RK39H4Y8CBA89W",
+          "return_id": "return_01M8AAXJWQ8YZSTCMCZJXRE1QX"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXKK6PQFNSBW6BZEVEC0E",
+          "return_id": "return_01M8AAXKQ35G65B6VYAPSR2X5P"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXMAFANBDN26SXN52Y8CJ",
+          "return_id": "return_01M8AAXMENWDG68358Y6RGSBCN"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXN17GQ3Q74ZA4QY5JNBC",
+          "return_id": "return_01M8AAXN56EFW9SYYCGDX04XFR"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXNQNGAJZEC02QQF88Y8D",
+          "return_id": "return_01M8AAXNVFPCSH54GP82PSM528"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXPE41E6VNKAN3WS5DCJ8",
+          "return_id": "return_01M8AAXPJ5SS9G1C6012SW8HKY"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXQ6GV8HNG8CTKXFDBC5K",
+          "return_id": "return_01M8AAXQBSSYH2RG9TY74B6HWS"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXQZ7TC1RWRDG8BZH4W5A",
+          "return_id": "return_01M8AAXR37HFS6KEE6F5CGC8N8"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXRT3P1HS74XETYBRCMDK",
+          "return_id": "return_01M8AAXRZ9ENQKV540224XBCTG"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXSQ395C1N91KQ17PMGSJ",
+          "return_id": "return_01M8AAXSVJJD0QZ5RJWP1JR3XR"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXTH6P36D0XTM7QRKJ3Q9",
+          "return_id": "return_01M8AAXTNEW95NDRWQ44DMFMAA"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXV6QD9NGNQB7YMWJTAEJ",
+          "return_id": "return_01M8AAXVAQ3FXKNY4RJ111YB7M"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXW0VEVRXBQTT50V8MDB3",
+          "return_id": "return_01M8AAXW6FJKHC8JJ4Q6GGDX0J"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXWRDJ9KPYAAZF0DAVM40",
+          "return_id": "return_01M8AAXWW3VZ4YQYHN3DCHT4J6"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXXFKB0ZASFTYWGQ8V7H8",
+          "return_id": "return_01M8AAXXK6AD57BF82Q7V6F8M0"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXY4TA1F14WSJ23BMTFFA",
+          "return_id": "return_01M8AAXY8TEGE15FD619ETQ4Z6"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXYVJ8WG1V2PPHD82AK4Z",
+          "return_id": "return_01M8AAXYZNGC1DEC216JKECZFV"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAXZJVZ9SGX643QECR5QZZ",
+          "return_id": "return_01M8AAXZPZ6WNEWP04W5JJR7NE"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AAY0EH0FEQXH3B1221G1J1",
+          "return_id": "return_01M8AAY0JP69K8P6R73ZEXK1WP"
+        }
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 18250,
+        "extra": {
+          "order_id": "order_01M8AAY14QB1D9R2GDTC26BV8A",
+          "return_id": "return_01M8AAY18H0FMGRMPVNYYM1FF4"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 21250,
+        "extra": {
+          "order_id": "order_01M8AAY1VFTGM159YJM41TKDWC",
+          "return_id": "return_01M8AAY1ZJ6KR9R6DFWGWJ1TZK"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 18625,
+        "extra": {
+          "order_id": "order_01M8AAY2GW85PBNK2QZ5A1E2A7",
+          "return_id": "return_01M8AAY2MJTSFG6EQQ0BPPVRYG"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 20083,
+        "extra": {
+          "order_id": "order_01M8AAY34SQNDGXQQ7XD5D9V33",
+          "return_id": "return_01M8AAY389394P1F2XRGVD0ABV"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 16834,
+        "extra": {
+          "order_id": "order_01M8AAY3R8AFRN6ZKC9ZRZHRXD",
+          "return_id": "return_01M8AAY3VD2Y2S10YX0DSFPSP5"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 17625,
+        "extra": {
+          "order_id": "order_01M8AAY4BVZFF64FHWYB1FFSBA",
+          "return_id": "return_01M8AAY4FDHF8834BGCGDPP6BR"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 18667,
+        "extra": {
+          "order_id": "order_01M8AAY4YT758N9PP06WEEXEVH",
+          "return_id": "return_01M8AAY529X1CR06KGXCK4QV21"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 25917,
+        "extra": {
+          "order_id": "order_01M8AAY5M5YZE4SXEDR88YJ7V4",
+          "return_id": "return_01M8AAY5RE32QYGNA2XRBH3Q1Q"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 18542,
+        "extra": {
+          "order_id": "order_01M8AAY69B1TRH6ZG4CVAG2T5S",
+          "return_id": "return_01M8AAY6D17XDJJMH6R1QWZM5C"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 16125,
+        "extra": {
+          "order_id": "order_01M8AAY6WE93KRDZD5S0V9GVBQ",
+          "return_id": "return_01M8AAY6ZSPA60E8ACSR9GGC55"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 21250,
+        "extra": {
+          "order_id": "order_01M8AAY7FRBQ63M16ME95ZN1Q2",
+          "return_id": "return_01M8AAY7JY0SK5KDSFHWPKYAAB"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 18625,
+        "extra": {
+          "order_id": "order_01M8AAY820MEBCQ7E47RDZ5GV6",
+          "return_id": "return_01M8AAY85EVA2JC0NMT1X8J6JS"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 17375,
+        "extra": {
+          "order_id": "order_01M8AAY8NHRSJ207RSVC1F7XKQ",
+          "return_id": "return_01M8AAY8S4PHDASSYM3C9FEQAG"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 27208,
+        "extra": {
+          "order_id": "order_01M8AAY99P6M9SQSPFKQWQBYF1",
+          "return_id": "return_01M8AAY9D61H1MW8RF3HR55Z8A"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 22125,
+        "extra": {
+          "order_id": "order_01M8AAY9WQ4MWZVTQ6XQK468KA",
+          "return_id": "return_01M8AAYA0171H4X4C8E4RSJJEH"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 19292,
+        "extra": {
+          "order_id": "order_01M8AAYAGBRESS53P5ZYVJN6HM",
+          "return_id": "return_01M8AAYAKXA15Q04F6SJ9E6SHT"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 20459,
+        "extra": {
+          "order_id": "order_01M8AAYB4HV0B65D3V0CCPHE4X",
+          "return_id": "return_01M8AAYB86WJS9A5HZH1A5WKSB"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 13667,
+        "extra": {
+          "order_id": "order_01M8AAYBQKA4GZ7MEZGWH16G0V",
+          "return_id": "return_01M8AAYBTS6QPGZNR0G35ZVHBT"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 27041,
+        "extra": {
+          "order_id": "order_01M8AAYCAJTVZ2R4SBXB7D1GRG",
+          "return_id": "return_01M8AAYCE0XWAVHKQE2XJ050E8"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=2 return_received_qty=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 16750,
+        "extra": {
+          "order_id": "order_01M8AAYCY1K1RRQ2ZQMY924CFA",
+          "return_id": "return_01M8AAYD1GN5Y69WCR35YYNF97"
+        }
+      }
+    ]
+  }
+]

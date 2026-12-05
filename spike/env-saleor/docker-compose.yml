@@ -1,0 +1,32 @@
+# Slim Saleor 3.23.50 stack for the Invarik hunt (no dashboard/jaeger/mailpit). Postgres :55435, API :8010.
+# SECRET_KEY lives in .env (generated, chmod 600, git-ignored).
+name: invarik-saleor
+x-backend: &backend
+  image: ghcr.io/saleor/saleor:3.23.50
+  env_file: .env
+  environment:
+    DATABASE_URL: postgres://saleor:saleor@db/saleor
+    CACHE_URL: redis://cache:6379/0
+    CELERY_BROKER_URL: redis://cache:6379/1
+    DEFAULT_CHANNEL_SLUG: default-channel
+    ALLOWED_HOSTS: localhost,127.0.0.1,api
+    HTTP_IP_FILTER_ALLOW_LOOPBACK_IPS: "True"
+    DEFAULT_FROM_EMAIL: noreply@example.test
+    EMAIL_URL: consolemail://
+    PUBLIC_URL: http://localhost:8010/
+services:
+  db:
+    image: postgres:15-alpine
+    environment: {POSTGRES_USER: saleor, POSTGRES_PASSWORD: saleor}
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U saleor"], interval: 5s, retries: 20}
+    ports: ["55435:5432"]
+  cache:
+    image: valkey/valkey:8.1-alpine
+  api:
+    <<: *backend
+    depends_on: {db: {condition: service_healthy}, cache: {condition: service_started}}
+    ports: ["8010:8000"]
+  worker:
+    <<: *backend
+    command: celery -A saleor --app=saleor.celeryconf:app worker --loglevel=info -B
+    depends_on: {db: {condition: service_healthy}, cache: {condition: service_started}}

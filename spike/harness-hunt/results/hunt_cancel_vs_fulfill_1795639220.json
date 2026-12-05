@@ -1,0 +1,560 @@
+[
+  {
+    "Scenario": "cancel_vs_fulfill",
+    "Invariant": "admin cancel ‖ admin fulfill on the same order ⇒ a canceled order has 0 live fulfillments and 0 live reservations",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 20,
+    "ConViol": 14,
+    "ConUnv": 0,
+    "ConTrials": 20,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZCX81WNE1VG79F6F5YEB has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZCX81WNE1VG79F6F5YEB"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZDDZ2PNYYP6BHTCE1KC7 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZDDZ2PNYYP6BHTCE1KC7"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZE5PRY4CXNEDK4T1TJF8 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZE5PRY4CXNEDK4T1TJF8"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZESEQTDAW1MJMYKF6YMF has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZESEQTDAW1MJMYKF6YMF"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZFBTE046BPRN8G7738DD has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZFBTE046BPRN8G7738DD"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZG4XTZCESDMCGZP6ZJ64 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZG4XTZCESDMCGZP6ZJ64"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZGWZ5M053ZXHZWGDGNPS has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZGWZ5M053ZXHZWGDGNPS"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZHQ0970BEQ4RBBF58HHM has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZHQ0970BEQ4RBBF58HHM"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZJGG2VKVJE6AMS8P73V9 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZJGG2VKVJE6AMS8P73V9"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZKA2R7AANHG7NGA3TR06 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZKA2R7AANHG7NGA3TR06"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZM6H30HQ03V5D7RZXWK9 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZM6H30HQ03V5D7RZXWK9"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZMS7HFBYQF90NHTWFB3G has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZMS7HFBYQF90NHTWFB3G"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZNJAQN4EH5BHEMMQW2FW has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZNJAQN4EH5BHEMMQW2FW"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZPCBVDKE4TD698KJEYSH has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZPCBVDKE4TD698KJEYSH"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZPXZWXJ5KSY4222FNJ04 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZPXZWXJ5KSY4222FNJ04"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZQKQEEQCZQSVNQZSZQW4 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZQKQEEQCZQSVNQZSZQW4"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZR44R3R0Q4SQGEJ565ZX has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZR44R3R0Q4SQGEJ565ZX"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZRQ2NAQA90ZP4RDT77C7 has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZRQ2NAQA90ZP4RDT77C7"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZSH9A8FG7P3NFFSW0WJV has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZSH9A8FG7P3NFFSW0WJV"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6ZTDVHK6HRZCZD30DMC6J has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZTDVHK6HRZCZD30DMC6J"
+        }
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 14250,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8A6ZV2HKHEQB3E12V20Y3XZ - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZV2HRKT0Y3BMCFKZ5XWB"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 22916,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8A6ZVT9MQG50CP2TZR5FPHW - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZVT9HT2CC3J1491GGQK9"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 19875,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order (order_01M8A6ZWDA7F69MPAQX5GFP48A) already has an existing active order change\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZWDA7F69MPAQX5GFP48A"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 20542,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8A6ZWX0HNE18PGASZSZHQ5Y - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZWX0XMMA8XSD1KHY5BQS"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=1 live_reservations=0",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 21375,
+        "extra": {
+          "order_id": "order_01M8A6ZXBP0M9JEM2CMRYJCV3W"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=1 live_reservations=0",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 18500,
+        "extra": {
+          "order_id": "order_01M8A6ZXTVYRBP0JG95ZC5FRJD"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 19500,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order (order_01M8A6ZY9PY83DE8Z4NE9HEH0K) already has an existing active order change\"}",
+        "extra": {
+          "order_id": "order_01M8A6ZY9PY83DE8Z4NE9HEH0K"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=1 live_reservations=0",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 21750,
+        "extra": {
+          "order_id": "order_01M8A6ZYST7M9230900H1QT29J"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=1 live_reservations=0",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 23417,
+        "extra": {
+          "order_id": "order_01M8A6ZZDDB2RED2MQ3MQV49KE"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=1 live_reservations=0",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 22834,
+        "extra": {
+          "order_id": "order_01M8A7003WNGBCY3MMZHTBM16Y"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 21917,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order (order_01M8A700M32CMTYS4YTSZ94H6D) already has an existing active order change\"}",
+        "extra": {
+          "order_id": "order_01M8A700M32CMTYS4YTSZ94H6D"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 15334,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order (order_01M8A7012HRS4G0Q3PNWVZPCQ7) already has an existing active order change\"}",
+        "extra": {
+          "order_id": "order_01M8A7012HRS4G0Q3PNWVZPCQ7"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=1 live_reservations=0",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 22500,
+        "extra": {
+          "order_id": "order_01M8A701GTGD0W90VHA58NMV9X"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 14584,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order (order_01M8A7021N8MM96E4ZQ102E2JM) already has an existing active order change\"}",
+        "extra": {
+          "order_id": "order_01M8A7021N8MM96E4ZQ102E2JM"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=1 live_reservations=0",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 19375,
+        "extra": {
+          "order_id": "order_01M8A702JGFYME07TR96KMY78Z"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=1 live_reservations=0",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 24000,
+        "extra": {
+          "order_id": "order_01M8A70348W7W5PQXD1V0MFEX6"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 21584,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8A703NNWRCWNG88NZVQ5GP1 - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8A703NNJ807KSQGPRZN1D4G"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 23625,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8A704CSPXZATVXTE9DPY5ZG - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8A704CSJ5C9P15R00W5B3PT"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 13959,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order (order_01M8A70562WYJYDRXWAZG74KWB) already has an existing active order change\"}",
+        "extra": {
+          "order_id": "order_01M8A70562WYJYDRXWAZG74KWB"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 22541,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8A705SPHQAYYDGCAXGFJ5VC - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8A705SP753YSDNDAXYSE3WG"
+        }
+      }
+    ]
+  }
+]

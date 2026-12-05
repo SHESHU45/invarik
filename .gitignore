@@ -1,0 +1,40 @@
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+
+# --- Claude Code local settings ---
+.claude/settings.local.json
+
+# --- Secrets and local test credentials (never commit) ---
+.env
+.env.*
+!.env.example
+.pw_*
+.admin_creds
+.app_token
+*.pem
+*.key
+
+# --- Build output ---
+bin/
+engine/.invarik/
+.invarik/
+
+# --- Spike: third-party app clones (2.5 GB, rebuildable from upstream) ---
+spike/alfio/
+spike/lago-api/
+spike/saleor-src/
+spike/medusa-prefix/
+spike/medusa-fixed/
+spike/medusa-latest/
+spike/medusa-starter/
+node_modules/
+
+# --- Spike: compiled harness binaries and run logs ---
+spike/harness/harness
+spike/harness-hunt/hunt
+spike/harness-lago/lagohunt
+spike/harness-medusa/harness
+spike/harness-saleor/saleorhunt
+spike/*.log

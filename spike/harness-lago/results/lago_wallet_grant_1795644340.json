@@ -1,0 +1,375 @@
+[
+  {
+    "Scenario": "wallet_grant",
+    "Invariant": "N grants of 1 credit ⇒ wallet.credits_balance == ledger (settled in − out) == successful grants",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "Trials": 20,
+    "Seq": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      }
+    ],
+    "Con": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 117291
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 240250
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 59333
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 258584
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 144083
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 81708
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 58000
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 93000
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 121708
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 184125
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 66250
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 113958
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 74833
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 140916
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 161084
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 189417
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 164375
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 122042
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 141875
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=5.00 ledger=5.00 successful=5",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 123292
+      }
+    ]
+  }
+]

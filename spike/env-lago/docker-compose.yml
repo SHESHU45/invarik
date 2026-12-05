@@ -1,0 +1,44 @@
+# Slim Lago v1.57.0 stack for the Invarik hunt (no front/pdf/clock). Postgres :55434, API :3030.
+# Local-only secrets live in .env (generated, chmod 600, git-ignored).
+name: invarik-lago
+x-backend: &backend
+  image: getlago/api:v1.57.0
+  env_file: .env
+  environment:
+    DATABASE_URL: postgresql://lago:lago@db:5432/lago?search_path=public
+    REDIS_URL: redis://redis:6379
+    LAGO_REDIS_CACHE_URL: redis://redis:6379
+    RAILS_ENV: production
+    RAILS_LOG_TO_STDOUT: "true"
+    LAGO_API_URL: http://localhost:3030
+    LAGO_FRONT_URL: http://localhost
+    LAGO_DISABLE_PDF_GENERATION: "true"
+    LAGO_DISABLE_SEGMENT: "true"
+    LAGO_USE_AWS_S3: "false"
+    LAGO_USE_GCS: "false"
+    LAGO_SIDEKIQ_WEB: "false"
+    LAGO_CREATE_ORG: "true"
+    LAGO_ORG_NAME: spike-org
+    LAGO_ORG_USER_EMAIL: spike-admin@example.test
+services:
+  db:
+    image: getlago/postgres-partman:15.0-alpine
+    environment: {POSTGRES_DB: lago, POSTGRES_USER: lago, POSTGRES_PASSWORD: lago, PGDATA: /data/postgres}
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U lago -d lago"], interval: 5s, retries: 20}
+    ports: ["55434:5432"]
+  redis:
+    image: redis:7-alpine
+    healthcheck: {test: ["CMD", "redis-cli", "ping"], interval: 5s, retries: 20}
+  migrate:
+    <<: *backend
+    command: ["./scripts/migrate.sh"]
+    depends_on: {db: {condition: service_healthy}}
+  api:
+    <<: *backend
+    command: ["./scripts/start.api.sh"]
+    depends_on: {migrate: {condition: service_completed_successfully}, redis: {condition: service_healthy}}
+    ports: ["3030:3000"]
+  worker:
+    <<: *backend
+    command: ["./scripts/start.worker.sh"]
+    depends_on: {migrate: {condition: service_completed_successfully}, redis: {condition: service_healthy}}

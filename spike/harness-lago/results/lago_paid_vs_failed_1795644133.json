@@ -1,0 +1,195 @@
+[
+  {
+    "Scenario": "paid_vs_failed",
+    "Invariant": "paid top-up: 'succeeded' ‖ 'failed' ⇒ credits granted \u003c=\u003e invoice ends paid, and balance == ledger",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "ConViol": 9,
+    "ConUnv": 0,
+    "Trials": 10,
+    "Seq": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=1 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=1 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=1 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=1 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=1 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=1 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=1 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=1 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=1 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=1 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 0
+      }
+    ],
+    "Con": [
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=2 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 14042
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 invoice_payment_status=1 wt_status=2",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 16500
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=2 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 30416
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "balance=10.00 ledger=10.00 invoice_payment_status=2 wt_status=1",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 21625
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 invoice_payment_status=1 wt_status=2",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 19916
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 invoice_payment_status=2 wt_status=2",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 17959
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 invoice_payment_status=1 wt_status=2",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 16833
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 invoice_payment_status=1 wt_status=2",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 18125
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 invoice_payment_status=1 wt_status=2",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 20667
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "balance=0.00 ledger=0.00 invoice_payment_status=1 wt_status=2",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 35959
+      }
+    ]
+  }
+]

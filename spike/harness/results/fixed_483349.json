@@ -1,0 +1,232 @@
+{
+  "base": "http://localhost:8081",
+  "label": "fixed",
+  "mode": "concurrent",
+  "n": 5,
+  "results": [
+    {
+      "trial": 1,
+      "promo_code": "T48334901F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 2,
+      "promo_code": "T48334902F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 3,
+      "promo_code": "T48334903F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 4,
+      "promo_code": "T48334904F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 5,
+      "promo_code": "T48334905F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 6,
+      "promo_code": "T48334906F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 7,
+      "promo_code": "T48334907F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 8,
+      "promo_code": "T48334908F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 9,
+      "promo_code": "T48334909F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 10,
+      "promo_code": "T48334910F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 11,
+      "promo_code": "T48334911F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 12,
+      "promo_code": "T48334912F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 13,
+      "promo_code": "T48334913F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 14,
+      "promo_code": "T48334914F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 15,
+      "promo_code": "T48334915F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 16,
+      "promo_code": "T48334916F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 17,
+      "promo_code": "T48334917F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 18,
+      "promo_code": "T48334918F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 19,
+      "promo_code": "T48334919F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    },
+    {
+      "trial": 20,
+      "promo_code": "T48334920F",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "unverified": true,
+      "send_spread_ns": 0,
+      "buyers": []
+    }
+  ],
+  "stage": "confirm",
+  "trials": 20,
+  "unverified": 20,
+  "violations": 0
+}

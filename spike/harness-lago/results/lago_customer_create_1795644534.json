@@ -1,0 +1,115 @@
+[
+  {
+    "Scenario": "customer_create",
+    "Invariant": "N creates with the same external_id ⇒ \u003c= 1 live customer (and report 5xx = availability cost)",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "Trials": 5,
+    "Seq": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 0
+      }
+    ],
+    "Con": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 224292,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 123125,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 144084,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 287584,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "customers=1",
+        "status_histogram": {
+          "200": 3,
+          "422": 2
+        },
+        "spread_ns": 168417,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"external_id\":[\"value_already_exist\"]}}"
+      }
+    ]
+  }
+]

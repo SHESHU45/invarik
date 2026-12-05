@@ -1,0 +1,160 @@
+[
+  {
+    "Scenario": "receive_dup",
+    "Invariant": "N confirmations of the same 1-unit return receipt ⇒ stock restocked \u003c= 1 AND received_quantity \u003c= 1",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 5,
+    "ConViol": 5,
+    "ConUnv": 0,
+    "ConTrials": 5,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AB4BBGK2J87XGX9SVH6CWB",
+          "return_id": "return_01M8AB4BFAP4GR9M1J59YCNSMR"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AB4C4Q42CFYV5S4CRQZ0ZF",
+          "return_id": "return_01M8AB4C9KC33PY28NN325VPTB"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AB4D0YK24EE7YAFWRYKRVC",
+          "return_id": "return_01M8AB4D5CV17TRZCAFRGXF3JH"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AB4DSDM9AJJP6F9VSVFGJ0",
+          "return_id": "return_01M8AB4DXD13FSWM8M1PKS5QYP"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "restocked=1 return_received_qty=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"An active Order Change is required to proceed\"}",
+        "extra": {
+          "order_id": "order_01M8AB4EMZVQ407DQRREA4M05B",
+          "return_id": "return_01M8AB4ESM99GN2PJS3BAHHM0H"
+        }
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=4 return_received_qty=1",
+        "status_histogram": {
+          "200": 4,
+          "400": 1
+        },
+        "spread_ns": 77084,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cannot receive more items than what was requested to be returned for item ordli_01M8AB4FDPDQHPTAJT8XFJ5JMY.\"}",
+        "extra": {
+          "order_id": "order_01M8AB4FDP2HAE4KMN8Q6ZCMWC",
+          "return_id": "return_01M8AB4FHCCYWJYPGW4VQKPBAF"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=5 return_received_qty=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 65291,
+        "extra": {
+          "order_id": "order_01M8AB4G5EPJHAG5SPB01E4T4Z",
+          "return_id": "return_01M8AB4G8YBDF3SW8GRE8VJT9A"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=4 return_received_qty=1",
+        "status_histogram": {
+          "200": 4,
+          "400": 1
+        },
+        "spread_ns": 70292,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cannot receive more items than what was requested to be returned for item ordli_01M8AB4GXEWSSB27WRN10MTB18.\"}",
+        "extra": {
+          "order_id": "order_01M8AB4GXDQJMRPDR0F5DNY0AK",
+          "return_id": "return_01M8AB4H0N7CZ3RAR34HHFH62M"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=5 return_received_qty=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 65792,
+        "extra": {
+          "order_id": "order_01M8AB4HK5S2EB580RBDZN2BN4",
+          "return_id": "return_01M8AB4HPC266C1G5XXZCD3R7X"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "restocked=5 return_received_qty=1",
+        "status_histogram": {
+          "200": 5
+        },
+        "spread_ns": 58750,
+        "extra": {
+          "order_id": "order_01M8AB4JBCMRFR3AMZ9GG8VNVT",
+          "return_id": "return_01M8AB4JESDA1M63K72VR4YQY8"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,235 @@
+[
+  {
+    "Scenario": "giftcard_shared",
+    "Invariant": "gift card G covers 1.5 checkouts; 2 checkouts use it, no other payment ⇒ every created order is fully covered (Σ order totals ≤ G − remaining balance)",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "Trials": 10,
+    "Seq": [
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      }
+    ],
+    "Con": [
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 541,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 1310 waits for ShareLock on transaction 9243; blocked by process 1309.\\nProcess 1309 waits for ShareLock on transaction 9242; blocked by process 1310.\\nHINT:  Se"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 14209,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 1331 waits for ShareLock on transaction 9289; blocked by process 1332.\\nProcess 1332 waits for ShareLock on transaction 9290; blocked by process 1331.\\nHINT:  Se"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 8250,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 1361 waits for ShareLock on transaction 9336; blocked by process 1360.\\nProcess 1360 waits for ShareLock on transaction 9337; blocked by process 1361.\\nHINT:  Se"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 220375,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 1382 waits for ShareLock on transaction 9384; blocked by process 1383.\\nProcess 1383 waits for ShareLock on transaction 9383; blocked by process 1382.\\nHINT:  Se"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 6708,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 1405 waits for ShareLock on transaction 9431; blocked by process 1406.\\nProcess 1406 waits for ShareLock on transaction 9430; blocked by process 1405.\\nHINT:  Se"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 6292,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 1434 waits for ShareLock on transaction 9477; blocked by process 1435.\\nProcess 1435 waits for ShareLock on transaction 9478; blocked by process 1434.\\nHINT:  Se"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 13375,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 1456 waits for ShareLock on transaction 9524; blocked by process 1457.\\nProcess 1457 waits for ShareLock on transaction 9525; blocked by process 1456.\\nHINT:  Se"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 3875,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 1479 waits for ShareLock on transaction 9572; blocked by process 1478.\\nProcess 1478 waits for ShareLock on transaction 9571; blocked by process 1479.\\nHINT:  Se"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 8750,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 1508 waits for ShareLock on transaction 9618; blocked by process 1507.\\nProcess 1507 waits for ShareLock on transaction 9619; blocked by process 1508.\\nHINT:  Se"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 undiscounted=40.00 unpaid=0.00 giftcard_used=40.00",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 9416,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 1530 waits for ShareLock on transaction 9665; blocked by process 1529.\\nProcess 1529 waits for ShareLock on transaction 9666; blocked by process 1530.\\nHINT:  Se"
+      }
+    ]
+  }
+]

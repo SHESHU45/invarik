@@ -1,0 +1,53 @@
+# testapp bug "doublecredit": the "payment succeeded" webhook checks status, then marks paid and enqueues a credit
+# job (check-then-act). Duplicate webhooks arriving together enqueue two jobs; a background worker credits twice.
+# Credits are applied asynchronously (~300 ms later), so judging without `settle` would see nothing (UNVERIFIED).
+# Expected: buggy VIOLATED (after settle), fixed NO_VIOLATION_FOUND.
+name: testapp.topup_double_credit
+description: Duplicate "paid" webhooks for one top-up credit the wallet exactly once.
+target:
+  base_url: ${TESTAPP_URL}
+  db: ${TESTAPP_DB}
+auth:
+  api: { header: Authorization, value: "Bearer ${TESTAPP_API_KEY}" }
+
+setup:
+  - request: { auth: api, method: POST, path: /wallets }
+    success: { status: "201" }
+    capture: { wallet_id: $.id }
+  - request: { auth: api, method: POST, path: "/wallets/{{ .wallet_id }}/topups", json: { amount: 1000 } }
+    success: { status: "201" }
+    capture: { topup_id: $.id, amount: $.amount }
+  - snapshot:
+      balance: select balance from wallets where id = :wallet_id
+
+burst:
+  actors: [2, 5]
+  step:
+    request: { auth: api, method: POST, path: "/topups/{{ .topup_id }}/paid" }
+    success: { status: "200" }
+
+settle:
+  strategy: db_stable
+  timeout: 10s
+  stable: 1s
+  queries:
+    - select count(*) from jobs where topup_id = :topup_id and not done
+
+invariants:
+  - id: credited-once
+    must_be_empty: select topup_id, count(*) from credits where topup_id = :topup_id group by 1 having count(*) > 1
+    witness: select 1 from credits where topup_id = :topup_id
+  - id: wallet-grew-by-topup-amount
+    description: the business effect; one top-up of `amount` grows the wallet by exactly `amount`
+    must_be_empty: |
+      select w.id, w.balance - :before.balance as grew from wallets w
+      where w.id = :wallet_id and w.balance - :before.balance <> :amount
+    witness: select 1 from credits where topup_id = :topup_id
+  - id: balance-matches-ledger
+    description: bookkeeping consistency only; holds even when the wallet is double-credited (balance and ledger both grow)
+    must_be_empty: |
+      select w.id, w.balance - :before.balance as grew, coalesce(sum(c.amount), 0) as ledger
+      from wallets w left join credits c on c.wallet_id = w.id
+      where w.id = :wallet_id group by w.id, w.balance
+      having w.balance - :before.balance <> coalesce(sum(c.amount), 0)
+    witness: select 1 from credits where topup_id = :topup_id

@@ -1,0 +1,94 @@
+[
+  {
+    "Scenario": "fulfill_dup",
+    "Invariant": "N admin fulfillments of the same 1-unit item ⇒ live fulfilled units \u003c= 1 AND stock deducted \u003c= 1",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 3,
+    "ConViol": 3,
+    "ConUnv": 0,
+    "ConTrials": 3,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "live_fulfilled_units=1 stock_deducted=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8AAV4HK39DFKDPD8Z2NB0DG - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8AAV4HK593RFFERRREVNTCZ"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "live_fulfilled_units=1 stock_deducted=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8AAV51BXKXF89MTH6X1GTA8 - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8AAV51BBCYKZ686MTWPDM7K"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "live_fulfilled_units=1 stock_deducted=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8AAV5J9XCBB37YN0QVR6AC2 - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8AAV5J90ZW9J139WMV5R4Z1"
+        }
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "live_fulfilled_units=2 stock_deducted=2",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 14458,
+        "extra": {
+          "order_id": "order_01M8AAV61CKR5RVRGEJJPXXF9B"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "live_fulfilled_units=2 stock_deducted=2",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 18000,
+        "extra": {
+          "order_id": "order_01M8AAV6GT6K8MDJBJ2V0H1VYA"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "live_fulfilled_units=2 stock_deducted=2",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 15542,
+        "extra": {
+          "order_id": "order_01M8AAV6Y293BKJHQKGZSCESCV"
+        }
+      }
+    ]
+  }
+]

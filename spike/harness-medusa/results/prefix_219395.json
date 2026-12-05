@@ -1,0 +1,107 @@
+{
+  "base": "http://localhost:9000",
+  "label": "prefix",
+  "mode": "concurrent",
+  "n": 5,
+  "results": [
+    {
+      "trial": 1,
+      "cart_id": "cart_01M8A61MMZG6AWHWGW08WV47DG",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 152667,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 153500
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 93083
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 4291
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 51791
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 833
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "cart_id": "cart_01M8A61P356PRM7NQZPD7ZXK8H",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 66459,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 67292
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 47167
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 20833
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 37000
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 833
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "cart_id": "cart_01M8A61QHGQV61EP2SF3CCXCHW",
+      "http_successes": 5,
+      "max_adjustments_per_item_promotion": 5,
+      "sum_adjustment_amount": 5,
+      "violated": true,
+      "unverified": false,
+      "send_spread_ns": 31000,
+      "attacks": [
+        {
+          "status": 200,
+          "sent_offset_ns": 4833
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 17125
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 32333
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 28750
+        },
+        {
+          "status": 200,
+          "sent_offset_ns": 1333
+        }
+      ]
+    }
+  ],
+  "trials": 3,
+  "unverified": 0,
+  "violations": 3
+}

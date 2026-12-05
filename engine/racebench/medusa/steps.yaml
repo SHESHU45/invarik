@@ -1,0 +1,40 @@
+# Reusable Medusa v2 step groups (store + admin API). Auth names expected in the scenario: store, admin.
+groups:
+  medusa.lookup:
+    outputs: [region_id, shipping_option_id, location_id]
+    steps:
+      - sql: select id as region_id from region where deleted_at is null order by created_at limit 1
+        capture: { region_id: region_id }
+      - sql: select id as shipping_option_id from shipping_option where deleted_at is null order by created_at limit 1
+        capture: { shipping_option_id: shipping_option_id }
+      - sql: select id as location_id from stock_location where deleted_at is null order by created_at limit 1
+        capture: { location_id: location_id }
+
+  medusa.place_order:
+    params: [variant_id, region_id, shipping_option_id]
+    outputs: [cart_id, order_id, item_id]
+    steps:
+      - request: { auth: store, method: POST, path: /store/carts,
+                   json: { region_id: "{{ .region_id }}", email: "buyer-{{ uniq }}@example.test" } }
+        capture: { cart_id: $.cart.id }
+      - request: { auth: store, method: POST, path: "/store/carts/{{ .cart_id }}/line-items",
+                   json: { variant_id: "{{ .variant_id }}", quantity: 1 } }
+      - request:
+          auth: store
+          method: POST
+          path: "/store/carts/{{ .cart_id }}"
+          json:
+            shipping_address: &addr { first_name: Spike, last_name: Test, address_1: 1 Test St, city: Berlin,
+                                      country_code: de, postal_code: "10115" }
+            billing_address: *addr
+      - request: { auth: store, method: POST, path: "/store/carts/{{ .cart_id }}/shipping-methods",
+                   json: { option_id: "{{ .shipping_option_id }}" } }
+      - request: { auth: store, method: POST, path: /store/payment-collections, json: { cart_id: "{{ .cart_id }}" } }
+        capture: { payment_collection_id: $.payment_collection.id }
+      - request: { auth: store, method: POST, path: "/store/payment-collections/{{ .payment_collection_id }}/payment-sessions",
+                   json: { provider_id: pp_system_default } }
+      - request: { auth: store, method: POST, path: "/store/carts/{{ .cart_id }}/complete" }
+        success: { status: 2xx, jsonpath_equals: { $.type: order } }
+        capture: { order_id: $.order.id }
+      - sql: select item_id from order_item where order_id = :order_id order by created_at limit 1
+        capture: { item_id: item_id }

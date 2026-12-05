@@ -1,0 +1,60 @@
+[
+  {
+    "Scenario": "register",
+    "Invariant": "N sign-ups with the same email ⇒ at most 1 auth identity and at most 1 registered customer for it",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 2,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "ConTrials": 2,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "provider_identities=1 registered_customers=1",
+        "status_histogram": {
+          "200": 1,
+          "401": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"unauthorized\",\"message\":\"Identity with email already exists\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "provider_identities=1 registered_customers=1",
+        "status_histogram": {
+          "200": 1,
+          "401": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"unauthorized\",\"message\":\"Identity with email already exists\"}"
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "provider_identities=1 registered_customers=1",
+        "status_histogram": {
+          "200": 1,
+          "401": 4
+        },
+        "spread_ns": 106375,
+        "first_error": "{\"type\":\"unauthorized\",\"message\":\"Provider identity with entity_id: dup+1795638804338571000@example.test, provider: emailpass, already exists.\"}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "provider_identities=1 registered_customers=1",
+        "status_histogram": {
+          "200": 1,
+          "401": 4
+        },
+        "spread_ns": 60708,
+        "first_error": "{\"type\":\"unauthorized\",\"message\":\"Provider identity with entity_id: dup+1795638804449151000@example.test, provider: emailpass, already exists.\"}"
+      }
+    ]
+  }
+]

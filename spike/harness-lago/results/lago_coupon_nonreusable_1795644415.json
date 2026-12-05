@@ -1,0 +1,455 @@
+[
+  {
+    "Scenario": "coupon_nonreusable",
+    "Invariant": "non-reusable coupon applied N times to one customer ⇒ \u003c= 1 active applied coupon",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "Trials": 20,
+    "Seq": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      }
+    ],
+    "Con": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 218209,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 46125,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 54000,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 43833,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 120583,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 96875,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 42916,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 36291,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 246458,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 43833,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 107167,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 43042,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 114084,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 39250,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 47459,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 51792,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 38250,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 53792,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 130750,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "active_applied=1",
+        "status_histogram": {
+          "200": 1,
+          "422": 4
+        },
+        "spread_ns": 34875,
+        "first_error": "{\"status\":422,\"error\":\"Unprocessable Entity\",\"code\":\"validation_errors\",\"error_details\":{\"coupon\":[\"coupon_is_not_reusable\"]}}"
+      }
+    ]
+  }
+]

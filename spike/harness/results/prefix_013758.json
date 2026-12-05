@@ -1,0 +1,132 @@
+{
+  "base": "http://localhost:8080",
+  "label": "prefix",
+  "n": 5,
+  "results": [
+    {
+      "trial": 1,
+      "promo_code": "T01375801P",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "send_spread_ns": 271208,
+      "buyers": [
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 9458,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.614+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 90083,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.617+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 272750,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.618+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 196125,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.618+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 1542,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.619+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "promo_code": "T01375802P",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "send_spread_ns": 204708,
+      "buyers": [
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 2084,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.684+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 41667,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.684+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 21792,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.684+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 206792,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.684+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 4125,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.685+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "promo_code": "T01375803P",
+      "max_usage": 1,
+      "http_successes": 0,
+      "tickets_using_code": 0,
+      "violated": false,
+      "send_spread_ns": 153250,
+      "buyers": [
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 154709,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.739+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 150834,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.739+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 5500,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.739+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 15375,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.739+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        },
+        {
+          "status": 404,
+          "success": false,
+          "sent_offset_ns": 1459,
+          "error": "{\"timestamp\":\"2026-11-25T20:07:58.739+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/session-expired\"}"
+        }
+      ]
+    }
+  ],
+  "trials": 3,
+  "violations": 0
+}

@@ -1,0 +1,51 @@
+# Medusa 2.23.0 finding (spike/REPORT_hunt.md, round 1): admin cancel ‖ admin create-fulfillment on one order.
+# Hand harness: 14/20 (cancel first) and 10/20 (fulfill first) concurrent vs 0/20 sequential.
+name: medusa.cancel_vs_fulfill
+description: A canceled order must hold no live fulfillment and no live stock reservation.
+include: [steps.yaml]
+target:
+  base_url: ${MEDUSA_URL}
+  db: ${MEDUSA_DB_DSN}
+auth:
+  admin: { header: Authorization, value: "Bearer ${MEDUSA_ADMIN_TOKEN}" }
+  store: { header: x-publishable-api-key, value: "${MEDUSA_PK}" }
+
+setup:
+  - use: medusa.lookup
+  - sql: |
+      select v.id as variant_id from product_variant v
+      where v.deleted_at is null and v.manage_inventory order by v.created_at, v.id offset 4 limit 1
+    capture: { variant_id: variant_id }
+  - use: medusa.place_order
+    with: { variant_id: "{{ .variant_id }}", region_id: "{{ .region_id }}", shipping_option_id: "{{ .shipping_option_id }}" }
+
+burst:
+  roles:
+    - name: cancel
+      request: { auth: admin, method: POST, path: "/admin/orders/{{ .order_id }}/cancel" }
+    - name: fulfill
+      request:
+        auth: admin
+        method: POST
+        path: "/admin/orders/{{ .order_id }}/fulfillments"
+        json: { items: [{ id: "{{ .item_id }}", quantity: 1 }], location_id: "{{ .location_id }}" }
+  orders: both
+  sweep: [0ms, 5ms, 20ms]
+
+settle: { strategy: db_stable, timeout: 10s, stable: 500ms }
+
+invariants:
+  - id: canceled-has-no-live-fulfillment
+    must_be_empty: |
+      select o.id from "order" o
+      join order_fulfillment ofl on ofl.order_id = o.id and ofl.deleted_at is null
+      join fulfillment f on f.id = ofl.fulfillment_id and f.deleted_at is null and f.canceled_at is null
+      where o.id = :order_id and o.status = 'canceled'
+    witness: select 1 from "order" where id = :order_id
+  - id: canceled-holds-no-reservation
+    must_be_empty: |
+      select r.id from reservation_item r
+      join order_item oi on oi.item_id = r.line_item_id
+      join "order" o on o.id = oi.order_id
+      where o.id = :order_id and o.status = 'canceled' and r.deleted_at is null
+    witness: select 1 from "order" where id = :order_id

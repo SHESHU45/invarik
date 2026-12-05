@@ -1,0 +1,31 @@
+# Invarik testapp: one Postgres, a BUGGY instance (all bugs on) and a FIXED instance (no bugs).
+#   buggy  http://localhost:18081   postgres://testapp:testapp@localhost:55440/testapp_buggy
+#   fixed  http://localhost:18082   postgres://testapp:testapp@localhost:55440/testapp_fixed
+# Local throwaway credentials, test-only. API key (both instances): testapp-local-key
+name: invarik-testapp
+services:
+  db:
+    image: postgres:16
+    environment: { POSTGRES_USER: testapp, POSTGRES_PASSWORD: testapp, POSTGRES_DB: testapp }
+    volumes: [ "./initdb:/docker-entrypoint-initdb.d:ro" ]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U testapp -d testapp_fixed"], interval: 2s, retries: 30 }
+    ports: [ "55440:5432" ]
+  buggy:
+    build: { context: .., dockerfile: testapp/Dockerfile }
+    image: invarik/testapp:dev
+    environment:
+      TESTAPP_DB: postgres://testapp:testapp@db:5432/testapp_buggy
+      TESTAPP_BUGS: all
+      TESTAPP_API_KEY: testapp-local-key
+    depends_on: { db: { condition: service_healthy } }
+    healthcheck: { test: ["CMD", "wget", "-qO-", "http://localhost:8080/health"], interval: 2s, retries: 30 }
+    ports: [ "18081:8080" ]
+  fixed:
+    image: invarik/testapp:dev
+    environment:
+      TESTAPP_DB: postgres://testapp:testapp@db:5432/testapp_fixed
+      TESTAPP_BUGS: none
+      TESTAPP_API_KEY: testapp-local-key
+    depends_on: { db: { condition: service_healthy }, buggy: { condition: service_started } }
+    healthcheck: { test: ["CMD", "wget", "-qO-", "http://localhost:8080/health"], interval: 2s, retries: 30 }
+    ports: [ "18082:8080" ]

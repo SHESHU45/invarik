@@ -1,0 +1,59 @@
+[
+  {
+    "Scenario": "giftcard_shared",
+    "Invariant": "gift card G covers 1.5 checkouts; 2 checkouts use it, no other payment ⇒ every created order is fully covered (Σ order totals ≤ G − remaining balance)",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "ConViol": 0,
+    "ConUnv": 0,
+    "Trials": 2,
+    "Seq": [
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 order_totals=0.00 giftcard_used=22.50 remaining=11.25",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 order_totals=0.00 giftcard_used=22.50 remaining=11.25",
+        "Hist": {
+          "CHECKOUT_NOT_FULLY_PAID": 1,
+          "ok": 1
+        },
+        "Spread": 0,
+        "Err": "{\"data\":{\"checkoutComplete\":{\"order\":null,\"errors\":[{\"field\":null,\"code\":\"CHECKOUT_NOT_FULLY_PAID\",\"message\":\"Provided payment methods can not cover the checkout's total amount\"}]}},\"extensions\":{\"cost\":{\"requestedQueryC"
+      }
+    ],
+    "Con": [
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 order_totals=0.00 giftcard_used=22.50 remaining=11.25",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 52583,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 774 waits for ShareLock on transaction 8412; blocked by process 775.\\nProcess 775 waits for ShareLock on transaction 8411; blocked by process 774.\\nHINT:  See se"
+      },
+      {
+        "Violated": false,
+        "Unverif": false,
+        "Detail": "orders=1 order_totals=0.00 giftcard_used=22.50 remaining=11.25",
+        "Hist": {
+          "ok": 1,
+          "transport": 1
+        },
+        "Spread": 6125,
+        "Err": "{\"errors\":[{\"message\":\"deadlock detected\\nDETAIL:  Process 797 waits for ShareLock on transaction 8459; blocked by process 798.\\nProcess 798 waits for ShareLock on transaction 8457; blocked by process 797.\\nHINT:  See se"
+      }
+    ]
+  }
+]

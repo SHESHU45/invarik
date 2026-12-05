@@ -1,0 +1,156 @@
+[
+  {
+    "Scenario": "fulfill_dup",
+    "Invariant": "N admin fulfillments of the same 1-unit item ⇒ live fulfilled units \u003c= 1 AND stock deducted \u003c= 1",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 5,
+    "ConViol": 5,
+    "ConUnv": 0,
+    "ConTrials": 5,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "live_fulfilled_units=1 stock_deducted=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8AB45212G3GZYD1A0E47VFQ - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8AB4521RYDJHYWDV5DCTTZD"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "live_fulfilled_units=1 stock_deducted=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8AB45YB3SCNJSQRQMP1KRZ6 - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8AB45YB97MR80FP294ANVV9"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "live_fulfilled_units=1 stock_deducted=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8AB46XDM941Z777WG244QY3 - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8AB46XD0QGNVYYQ997QNH6F"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "live_fulfilled_units=1 stock_deducted=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8AB47JSH4RCF5Q4VQ00CXPD - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8AB47JR2QS01FWGNB5HX0Z8"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "live_fulfilled_units=1 stock_deducted=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 4
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8AB4841GFFSYD4GC0F9BK8F - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8AB4840NESKPQC3G3P04REQ"
+        }
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "live_fulfilled_units=4 stock_deducted=4",
+        "status_histogram": {
+          "200": 4,
+          "400": 1
+        },
+        "spread_ns": 90250,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cannot fulfill more items than what was ordered for item ordli_01M8AB48W4M3MFHTA0ABEJ6X66.\"}",
+        "extra": {
+          "order_id": "order_01M8AB48W3TSA80F2K5GRJ2QSH"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "live_fulfilled_units=3 stock_deducted=3",
+        "status_histogram": {
+          "200": 3,
+          "400": 2
+        },
+        "spread_ns": 66125,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cannot fulfill more items than what was ordered for item ordli_01M8AB49DAR3J15P6FR3JPTMR7.\"}",
+        "extra": {
+          "order_id": "order_01M8AB49DAEBKE0N61AFMREMEN"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "live_fulfilled_units=3 stock_deducted=3",
+        "status_histogram": {
+          "200": 3,
+          "400": 2
+        },
+        "spread_ns": 70291,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cannot fulfill more items than what was ordered for item ordli_01M8AB49VYS7Y76FG4NRYEK18S.\"}",
+        "extra": {
+          "order_id": "order_01M8AB49VYMGPM8E7NMEH4MTRE"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "live_fulfilled_units=3 stock_deducted=3",
+        "status_histogram": {
+          "200": 3,
+          "400": 2
+        },
+        "spread_ns": 73750,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cannot fulfill more items than what was ordered for item ordli_01M8AB4AAN7M3RW4CPK1BMV4S4.\"}",
+        "extra": {
+          "order_id": "order_01M8AB4AANN2ZM7JWMG4E5D4BR"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "live_fulfilled_units=3 stock_deducted=3",
+        "status_histogram": {
+          "200": 3,
+          "400": 2
+        },
+        "spread_ns": 61250,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Cannot fulfill more items than what was ordered for item ordli_01M8AB4ASNJ89TSR1PM0T2MSN6.\"}",
+        "extra": {
+          "order_id": "order_01M8AB4ASMBKPFET85ZJVPY5FS"
+        }
+      }
+    ]
+  }
+]

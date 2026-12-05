@@ -1,0 +1,98 @@
+[
+  {
+    "Scenario": "cancel_vs_fulfill",
+    "Invariant": "admin cancel ‖ admin fulfill on the same order ⇒ never (order canceled AND a live fulfillment exists)",
+    "SeqViol": 0,
+    "SeqUnv": 0,
+    "SeqTrials": 3,
+    "ConViol": 1,
+    "ConUnv": 0,
+    "ConTrials": 3,
+    "SeqTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6YX5Z90AJTZVS4EB1ZV7S has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6YX5Z90AJTZVS4EB1ZV7S"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6YXR4A3B249B8YKBPWH7Y has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6YXR4A3B249B8YKBPWH7Y"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 0,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order with id order_01M8A6YYQCJ4X7TJG49TYEG8HT has been canceled.\"}",
+        "extra": {
+          "order_id": "order_01M8A6YYQCJ4X7TJG49TYEG8HT"
+        }
+      }
+    ],
+    "ConTrialsOut": [
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=1",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 18500,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"Order (order_01M8A6YZNXAG3P1WX5N0RKPZC0) already has an existing active order change\"}",
+        "extra": {
+          "order_id": "order_01M8A6YZNXAG3P1WX5N0RKPZC0"
+        }
+      },
+      {
+        "violated": true,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=1 live_reservations=0",
+        "status_histogram": {
+          "200": 2
+        },
+        "spread_ns": 22416,
+        "extra": {
+          "order_id": "order_01M8A6Z074GFD7HFHN58HHW9D6"
+        }
+      },
+      {
+        "violated": false,
+        "unverified": false,
+        "detail": "status=canceled live_fulfillments=0 live_reservations=0",
+        "status_histogram": {
+          "200": 1,
+          "400": 1
+        },
+        "spread_ns": 18542,
+        "first_error": "{\"type\":\"invalid_data\",\"message\":\"No stock reservation found for item ordli_01M8A6Z0PHJH0CGE02ZK3JFHQX - Medusa T-Shirt (M / Black)\"}",
+        "extra": {
+          "order_id": "order_01M8A6Z0PHB9MBV2HSSQVHNBFV"
+        }
+      }
+    ]
+  }
+]
