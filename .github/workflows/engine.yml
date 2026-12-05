@@ -1,0 +1,43 @@
+name: engine
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: engine
+
+jobs:
+  test:
+    name: vet, gofmt, unit tests, validate scenarios
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: engine/go.mod
+          cache-dependency-path: engine/go.sum
+      - run: make test
+      - run: make validate
+
+  acceptance:
+    name: acceptance (engine vs testapp guinea pig)
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: engine/go.mod
+          cache-dependency-path: engine/go.sum
+      - run: make testapp-it
+      - run: make acceptance
+      - if: always()
+        run: docker compose -f testapp/docker-compose.yml logs --no-color | tail -200
+      - if: always()
+        run: make testapp-down

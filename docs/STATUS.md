@@ -15,7 +15,7 @@ everything else; nothing here requires the earlier chat.
 | Real-app spikes (Phase 1) | **Done, gate passed.** 2 known-bug repros + 3 unknown-bug hunts. | `spike/REPORT*.md` |
 | Engine (Phase 2) | **M0 + M1 done.** `invarik validate` and `invarik run` work on single-step scenarios. **M2 next.** | `docs/engine_plan.md` (§7 milestones, §11 progress log), `engine/README.md` |
 | Upstream bug reports | **Drafted, not filed** (your decision). | see §4 |
-| Git / CI | **None yet.** The folder is not a git repository. | see §5 |
+| Git / CI | **Done (2026-12-05).** Public repo https://github.com/SHESHU45/invarik (branch `main`). CI (`.github/workflows/engine.yml`) runs vet + gofmt + unit tests + scenario validation, then the testapp self-test and M1 acceptance in Docker. App clones, binaries and local credentials are git-ignored. | `README.md`, `.gitignore` |
 
 ## 2. Evidence collected so far
 
@@ -66,7 +66,7 @@ effects (check effects against known inputs); a broken invariant aborts the run.
 | :--- | :--- | :--- | :--- |
 | 1 | **File the 3 apparently-new bugs upstream?** (Medusa cancel ‖ fulfill + return-receipt; Saleor voucher) plus comments on Medusa #17369 and Saleor #19979 | Recommended before any public launch: credibility. Drafts are ready to paste. | end of `spike/REPORT_hunt.md` and `spike/REPORT_saleor.md` |
 | 2 | **Open-core / license** | Recommended: open-source engine + RaceBench; commercial registry, hosted gate, agent guardrail. Needed before first public push. | `docs/engine_plan.md` §10 |
-| 3 | **Set up git (and CI)** | Recommended before M2 so each milestone is a reviewable commit. `engine/.gitignore` exists; `spike/` is 2.5 GB (cloned apps, node_modules) and should be ignored or kept out of the repo. | — |
+| 3 | ~~Set up git (and CI)~~ **Done 2026-12-05**: public repo, no license yet (all rights reserved until decision 2). Note: the unfiled bug details in `spike/REPORT_hunt.md` and `spike/REPORT_saleor.md` are now public, which makes decision 1 more urgent. | — |
 | 4 | **Phase 0 interviews** | Still the main business risk; 15–20 interviews, ≥ 3 design partners. I can draft outreach messages and a tracking sheet. | `docs/phase0_wedge.md` §5 |
 
 ## 5. Resuming at M2 — what to do
